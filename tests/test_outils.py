@@ -138,3 +138,17 @@ def test_schemas_coherents_avec_les_fonctions():
         params = inspect.signature(outils.FONCTIONS[f["name"]]).parameters
         assert set(f["parameters"]["properties"]) <= set(params), f["name"]
         assert set(f["parameters"]["required"]) <= set(f["parameters"]["properties"]), f["name"]
+
+
+@pytest.mark.parametrize("debut,fin,attendu", [
+    ("2025-01-01", "2025-12-31", "2025"), ("2026-01-01", "2026-06-30", "1er semestre 2026"),
+    ("2026-03-01", "2026-03-31", "mars 2026"), ("2025-03-01", "2025-05-31", "de mars à mai 2025"),
+    ("2024-07-26", "2024-08-11", "du 26/07/2024 au 11/08/2024"), ("2025-06-21", "2025-06-21", "le 21/06/2025"),
+])
+def test_libelle_des_periodes(debut, fin, attendu):
+    assert outils.libelle(pd.Timestamp(debut), pd.Timestamp(fin)) == attendu
+
+
+def test_lecture_des_comparaisons():
+    assert outils.classement_poles("2025", "2025", "2024", "2024")["lecture"].endswith("2025 comparé à 2024")
+    assert outils.comparer_periodes("reseau", "2019", "2019", "2025", "2025")["lecture"].endswith("2025 comparé à 2019")

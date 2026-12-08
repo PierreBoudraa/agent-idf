@@ -78,6 +78,7 @@ et ne fais pas de calcul de tête : si un outil peut le calculer, appelle-le.
 - Si la question sort de ces données, dis-le simplement, sans appeler d'outil.
 - Si un résultat contient des « avertissements », mentionne-les dans ta réponse.
 - Parle de « validations », pas de « personnes » ni de « voyageurs » : un voyageur peut valider plusieurs fois.
+- Quand un résultat contient un champ « lecture », reprends ses noms de périodes tels quels (par exemple « 2025 comparé à 2024 ») : ne les reformule pas en dates.
 - Réponds en 2 à 5 phrases, avec la période exacte. Écris les grands nombres avec des espaces \
 (5 911 396) ou en millions (5,9 millions)."""
 

@@ -4,6 +4,8 @@ On pose une question en français (« Quel pôle a le plus progressé entre 2024
 
 **Le modèle ne calcule rien lui-même : chaque chiffre de la réponse vient d'un outil, et un vérificateur automatique refuse ceux qui n'en viennent pas.**
 
+**[Essayer la démo](https://agent-idf.vercel.app)** (le premier chargement après une période sans visite prend une vingtaine de secondes).
+
 Les données et le modèle de prévision viennent de mon projet précédent, [frequentation-idf](https://github.com/PierreBoudraa/frequentation-idf) (validations quotidiennes 2015 - juin 2026, prévision J+1 à J+7).
 
 ## Résultats
@@ -95,7 +97,7 @@ python -m app.agent "Quel pôle a le plus progressé entre 2024 et 2025 ?"
 Tests et évaluation :
 
 ```bash
-pytest                                      # 63 tests, sans réseau ni LLM (faux modèle)
+pytest                                      # 70 tests, sans réseau ni LLM (faux modèle)
 python -m eval.evaluer --pause 20           # appelle le vrai modèle configuré
 ```
 

@@ -174,6 +174,27 @@ def _periode(d, f):
     return {"debut": f"{d:%Y-%m-%d}", "fin": f"{f:%Y-%m-%d}"}
 
 
+MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
+        "novembre", "décembre"]
+
+
+def libelle(d, f):
+    """Nom lisible d'une période : « 2025 », « 1er semestre 2026 », « mars 2026 », « du 26/07/2024 au 11/08/2024 ».
+    Le modèle le recopie tel quel, ce qui lui évite de mal reformuler les dates."""
+    fin_de_mois = f == f + pd.offsets.MonthEnd(0)
+    if d.day == 1 and fin_de_mois and d.year == f.year:
+        if d.month == 1 and f.month == 12:
+            return str(d.year)
+        if (d.month, f.month) in ((1, 6), (7, 12)):
+            return f"{'1er' if d.month == 1 else '2e'} semestre {d.year}"
+        if d.month == f.month:
+            return f"{MOIS[d.month - 1]} {d.year}"
+        return f"de {MOIS[d.month - 1]} à {MOIS[f.month - 1]} {d.year}"
+    if d == f:
+        return f"le {d:%d/%m/%Y}"
+    return f"du {d:%d/%m/%Y} au {f:%d/%m/%Y}"
+
+
 # ---------------------------------------------------------------- outils
 
 def validations(perimetre=RESEAU, debut=None, fin=None, pas="jour"):
@@ -240,7 +261,7 @@ def comparer_periodes(perimetre=RESEAU, debut_a=None, fin_a=None, debut_b=None, 
                               "moyenne_par_jour": int(round(s.mean()))}
     resultat = {"perimetre": perimetre, "periode_a": resume(a, da, fa), "periode_b": resume(b, db, fb),
                 "evolution_moyenne_par_jour_pct": _pct(b.mean(), a.mean()),
-                "note": "évolution = de la période A vers la période B, en moyenne par jour"}
+                "lecture": f"évolution de la moyenne par jour : {libelle(db, fb)} comparé à {libelle(da, fa)}"}
     return _avec_avertissements(resultat, [perimetre], [(da, fa), (db, fb)])
 
 
@@ -262,6 +283,10 @@ def classement_poles(debut=None, fin=None, debut_reference=None, fin_reference=N
     resultat = {"periode": _periode(d, f), "tri": f"{cle} décroissant", "poles": lignes}
     if ref:
         resultat["periode_reference"] = _periode(*ref)
+        resultat["lecture"] = (f"moyenne_par_jour : {libelle(d, f)} ; moyenne_par_jour_reference : {libelle(*ref)} ; "
+                               f"evolution_pct : {libelle(d, f)} comparé à {libelle(*ref)}")
+    else:
+        resultat["lecture"] = f"moyenne par jour, {libelle(d, f)}"
     return _avec_avertissements(resultat, PERIMETRES[1:], [(d, f)] + ([ref] if ref else []))
 
 
