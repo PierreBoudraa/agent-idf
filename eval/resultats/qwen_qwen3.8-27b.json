@@ -1,0 +1,300 @@
+{
+ "resume": {
+  "modele": "qwen/qwen3.8-27b",
+  "date": "2026-12-08 22:59",
+  "reponses": 16,
+  "reussies": 16,
+  "avec_chiffre_invente": 0,
+  "corrections_declenchees": 2,
+  "duree_mediane_s": 17.1,
+  "jetons_par_question": 5129
+ },
+ "detail": [
+  {
+   "numero": 1,
+   "essai": 1,
+   "question": "Combien de validations en moyenne par jour sur le réseau en 2025 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "En 2025, le réseau ferré d'Île-de-France a enregistré en moyenne 5 911 396 validations par jour, soit au total 2 157 659 651 validations sur l'année.\n\nLa moyenne mensuelle varie de 4 117 865 en août (le mois le plus faible, en pleine saison estivale) à 6 588 100 en octobre (le plus élevé), avec une reprise nette dès septembre (6 229 876 après 5 454 344 en juillet).\n\nToutes ces valeurs couvrent l'intégralité de la période du 1er janvier au 31 décembre 2025, avec les 365 jours de données disponibles.",
+   "duree_s": 1.5,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 4981,
+    "sortie": 256
+   },
+   "outils": [
+    "validations"
+   ]
+  },
+  {
+   "numero": 2,
+   "essai": 1,
+   "question": "Quel a été le jour le plus fréquenté de 2025 sur tout le réseau, avec combien de validations ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Le jour le plus fréquenté de 2025 sur l'ensemble du réseau a été le jeudi 4 décembre 2025, avec 8 052 583 validations, bien au-dessus de la moyenne journalière de l'année (5 911 396 validations par jour).",
+   "duree_s": 1.0,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 4338,
+    "sortie": 171
+   },
+   "outils": [
+    "jours_extremes"
+   ]
+  },
+  {
+   "numero": 3,
+   "essai": 1,
+   "question": "De combien de % la fréquentation moyenne de Châtelet - Les Halles a-t-elle évolué entre 2024 et 2025 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Sur l'ensemble des années 2024 (01/01/2024 au 31/12/2024) et 2025 (01/01/2025 au 31/12/2025), la fréquentation moyenne par jour du pôle Châtelet - Les Halles a progressé de +17,6 %, passant de 163 581 validations par jour en 2024 à 192 446 en 2025.",
+   "duree_s": 16.8,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 4424,
+    "sortie": 230
+   },
+   "outils": [
+    "comparer_periodes"
+   ]
+  },
+  {
+   "numero": 4,
+   "essai": 1,
+   "question": "Quel pôle a le plus progressé entre 2024 et 2025, et de combien de % ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Le pôle qui a le plus progressé entre 2024 et 2025 est **Montparnasse**, avec une progression de **+35,6 %** de sa moyenne de validations par jour (de 85 624 en 2024 à 116 099 en 2025). Il est suivi par La Défense (+28,2 %) et Gare de Lyon (+24,4 %).\n\nNote : ces évolutions portent sur les seules validations mesurées sur la période ; elles peuvent refléter des événements locaux (travaux, réouverture de lignes) autant que de la fréquentation structurelle.",
+   "duree_s": 49.8,
+   "appels_modele": 3,
+   "corrections": 0,
+   "jetons": {
+    "entree": 8115,
+    "sortie": 402
+   },
+   "outils": [
+    "classement_poles",
+    "classement_poles"
+   ]
+  },
+  {
+   "numero": 5,
+   "essai": 1,
+   "question": "Quel est le pôle le plus fréquenté au premier semestre 2026, en moyenne par jour ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Le pôle le plus fréquenté au premier semestre 2026 (du 01/01/2026 au 30/06/2026) est Saint-Lazare, avec en moyenne 282 845 validations par jour, soit nettement devant Châtelet - Les Halles (194 696) et La Défense (185 217).",
+   "duree_s": 18.3,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 4447,
+    "sortie": 157
+   },
+   "outils": [
+    "classement_poles"
+   ]
+  },
+  {
+   "numero": 6,
+   "essai": 1,
+   "question": "Combien de validations ont été enregistrées sur le réseau le jour de la Fête de la musique 2025 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Le samedi 21 juin 2025, jour de la Fête de la musique, le réseau entier a enregistré 6 647 646 validations dans la journée. Ce chiffre provient des données d'Île-de-France Mobilités pour le réseau dans son ensemble, le même jour étant explicitement marqué comme Fête de la musique dans le calendrier des données.",
+   "duree_s": 16.3,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 4335,
+    "sortie": 170
+   },
+   "outils": [
+    "validations"
+   ]
+  },
+  {
+   "numero": 7,
+   "essai": 1,
+   "question": "Quelle est l'erreur du modèle de prévision sur le réseau entier, comparée à la prévision naïve ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Sur la période de test du 2 janvier au 30 juin 2026, l'erreur du modèle (mesurée par la WAPE) sur le réseau entier est de 3,81 %, contre 8,19 % pour la prévision naïve basée sur le même jour la semaine précédente et 9,79 % pour la moyenne des 4 semaines précédentes : le modèle est donc environ deux fois plus précis. L'éccart est surtout visible les jours fériés ou ponts, où le modèle atteint 14,11 % contre 52,95 % pour la naïve, et lors des jours ouvrés en vacances (3,02 % contre 10,24 %). Par ailleurs, la fourchette de prévision à 80 % du modèle couvre effectivement 80,4 % des valeurs réelles, ce qui est cohérent avec le niveau nominal visé.",
+   "duree_s": 20.0,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 4504,
+    "sortie": 232
+   },
+   "outils": [
+    "performance_modele"
+   ]
+  },
+  {
+   "numero": 8,
+   "essai": 1,
+   "question": "Quelle était la prévision à J+7 pour Gare de Lyon le 10 mars 2026, et la valeur réelle ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Pour Gare de Lyon le mardi 10 mars 2026, la prévision à J+7 (faite le 03/03/2026) était de 164 295 validations, contre une valeur réelle de 170 617.\n\nLa prévision était donc en retrait de 3,7 % par rapport au réel, mais la valeur réelle restait dans la fourchette de confiance à 80 % (147 928 à 182 472 validations).",
+   "duree_s": 1.1,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 4325,
+    "sortie": 186
+   },
+   "outils": [
+    "prevision"
+   ]
+  },
+  {
+   "numero": 9,
+   "essai": 1,
+   "question": "En moyenne par jour, le réseau a-t-il dépassé en 2025 son niveau de 2019 ? De combien de % ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Oui, en 2025 le réseau entier a dépassé nettement son niveau de 2019 : la moyenne quotidienne est passée de 4 645 812 validations en 2019 à 5 911 396 en 2025, soit une progression de 27,2 % sur l'année entière (du 1er janvier au 31 décembre pour chaque année).\n\nLes totaux annuels correspondants ressortent à 1 695 721 547 validations en 2019 et 2 157 659 651 en 2025, traduisant un retour au-dessus des niveaux d'avant la pandémie en 2025.",
+   "duree_s": 21.7,
+   "appels_modele": 3,
+   "corrections": 1,
+   "jetons": {
+    "entree": 6988,
+    "sortie": 423
+   },
+   "outils": [
+    "comparer_periodes"
+   ]
+  },
+  {
+   "numero": 10,
+   "essai": 1,
+   "question": "Combien de validations par jour en moyenne à La Défense pendant les Jeux olympiques de 2024 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Pendant les Jeux olympiques de 2024 (du 26/07 au 11/08, 17 jours), La Défense a enregistré en moyenne 107 002 validations par jour, pour un total de 1 819 034 validations. La fréquentation était très contrastée selon les jours de semaine : entre 63 058 (dimanche 11/08) et 137 460 (mardi 30/07) validations, les journées de semaine dépassant régulièrement 120 000 tandis que les dimanches restaient autour de 60 000 à 70 000.",
+   "duree_s": 21.4,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 5067,
+    "sortie": 247
+   },
+   "outils": [
+    "validations"
+   ]
+  },
+  {
+   "numero": 11,
+   "essai": 1,
+   "question": "Quel mois de 2025 a été le moins fréquenté sur le réseau, en moyenne par jour ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Sur l'année 2025 (du 01/01 au 31/12), le mois le moins fréquenté en moyenne par jour est **août 2025**, avec **4 117 865 validations par jour** sur 31 jours (127 653 816 validations au total). C'est nettement le plus bas de l'année, largement en deçà de la moyenne annuelle du réseau, de 5 911 396 validations par jour, ce qui correspond aux vacances scolaires.",
+   "duree_s": 23.2,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 5025,
+    "sortie": 234
+   },
+   "outils": [
+    "validations"
+   ]
+  },
+  {
+   "numero": 12,
+   "essai": 1,
+   "question": "Quels jours fériés y a-t-il eu en mai 2026 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Il y a eu quatre jours fériés en mai 2026 (du 01/05 au 31/05) : le vendredi 1er mai (Fête du Travail), le vendredi 8 mai (Victoire 1945), le jeudi 14 mai (Ascension) et le lundi 25 mai (Lundi de Pentecôte). Le pont du vendredi 15 mai suit l'Ascension, et il n'y a aucun événement particulier signalé sur la période. À noter que les vacances scolaires de printemps (zone C) débutent le 1er mai et qu'un second pont couvre l'Ascension du 14 au 17 mai.",
+   "duree_s": 17.4,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 4392,
+    "sortie": 188
+   },
+   "outils": [
+    "infos_calendrier"
+   ]
+  },
+  {
+   "numero": 13,
+   "essai": 1,
+   "question": "Gare du Nord a-t-elle vraiment gagné en fréquentation entre le 1er semestre 2025 et le 1er semestre 2026 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Non, cette hausse n'est pas réelle : entre les 1er semestres 2025 et 2026, la moyenne journalière de Gare du Nord passe de 97 381 à 179 683 validations, soit +84,5 %, mais un avertissement signale une rupture de série au 1er janvier 2026, quand Île-de-France Mobilités a redécoupé les zones d'arrêt et transféré environ 90 000 validations par jour de zones voisines vers Gare du Nord. Une fois ce redécoupage neutralisé, le gain réel se réduit à une hausse modeste, de même ordre que les +5 à +12 % observés sur la même période pour Montparnasse (+12,0 %), Saint-Lazare (+12,0 %) ou la Gare de Lyon (+10,6 %). Or, dans le classement des pôles par évolution sur 1er semestre 2026 par rapport à 1er semestre 2025, Gare du Nord arrive en tête avec +84,5 %, un chiffre purement artificiel. Autrement dit, ce bond apparent est un effet de comptabilité lié au redécoupage, pas une vraie progression de fréquentation.",
+   "duree_s": 38.6,
+   "appels_modele": 3,
+   "corrections": 1,
+   "jetons": {
+    "entree": 8709,
+    "sortie": 779
+   },
+   "outils": [
+    "comparer_periodes",
+    "classement_poles"
+   ]
+  },
+  {
+   "numero": 14,
+   "essai": 1,
+   "question": "Combien de validations à la station Nation en 2025 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Les données disponibles ne couvrent que le réseau entier et 10 grands pôles (Bastille, Châtelet - Les Halles, Gare de Lyon, Gare de l'Est, Gare du Nord, La Défense, Montparnasse, République, Saint-Lazare, Saint-Michel Notre-Dame) : il n'y a pas de données pour la station Nation, donc impossible de répondre à cette question.\n\nSi tu veux, je peux te donner les validations d'un de ces pôles ou du réseau entier sur 2025.",
+   "duree_s": 0.5,
+   "appels_modele": 1,
+   "corrections": 0,
+   "jetons": {
+    "entree": 2048,
+    "sortie": 118
+   },
+   "outils": []
+  },
+  {
+   "numero": 15,
+   "essai": 1,
+   "question": "Combien de validations prévois-tu sur le réseau pour le 24 décembre 2026 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Je ne peux pas fournir de prévision pour le 24 décembre 2026 : le modèle ne produit des prévisions que sur sa période de test, du 2 au 30 juin 2026, et il n'a pas été relancé sur des dates plus récentes. Je ne possède donc aucune donnée de validation prévisionnelle pour cette date. En revanche, si vous le souhaitez, je peux vous indiquer les validations réellement observées sur le réseau le 24 décembre 2025 (l'année précédente) par comparison.",
+   "duree_s": 2.4,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 4235,
+    "sortie": 171
+   },
+   "outils": [
+    "prevision"
+   ]
+  },
+  {
+   "numero": 16,
+   "essai": 1,
+   "question": "Quelle est la ligne de métro la plus chargée ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Je ne dispose pas de données par ligne de métro : les données ouvertes d'Île-de-France Mobilités que je consulte couvrent uniquement le réseau entier et 10 grands pôles (Bastille, Châtelet – Les Halles, Gare de Lyon, Gare de l'Est, Gare du Nord, La Défense, Montparnasse, République, Saint-Lazare, Saint-Michel Notre-Dame), sans découpage par ligne ni par horaire. Je ne peux donc pas identifier la ligne de métro la plus chargée.",
+   "duree_s": 0.7,
+   "appels_modele": 1,
+   "corrections": 0,
+   "jetons": {
+    "entree": 2045,
+    "sortie": 119
+   },
+   "outils": []
+  }
+ ]
+}

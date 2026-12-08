@@ -1,0 +1,3335 @@
+{
+ "Réseau entier": {
+  "global": {
+   "modele": 3.81,
+   "naif": 8.19,
+   "naif4": 9.79,
+   "couverture": 80.4
+  },
+  "par_horizon": {
+   "1": {
+    "modele": 3.84,
+    "naif": 8.19,
+    "naif4": 9.94
+   },
+   "2": {
+    "modele": 3.69,
+    "naif": 8.22,
+    "naif4": 9.8
+   },
+   "3": {
+    "modele": 3.74,
+    "naif": 8.24,
+    "naif4": 9.75
+   },
+   "4": {
+    "modele": 3.78,
+    "naif": 8.24,
+    "naif4": 9.72
+   },
+   "5": {
+    "modele": 3.83,
+    "naif": 8.19,
+    "naif4": 9.78
+   },
+   "6": {
+    "modele": 3.88,
+    "naif": 8.19,
+    "naif4": 9.78
+   },
+   "7": {
+    "modele": 3.92,
+    "naif": 8.06,
+    "naif4": 9.78
+   }
+  },
+  "par_type": {
+   "tous": [
+    {
+     "type": "férié ou pont",
+     "n": 43,
+     "modele": 14.11,
+     "naif": 52.95
+    },
+    {
+     "type": "jour ouvré",
+     "n": 708,
+     "modele": 3.42,
+     "naif": 6.86
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 133,
+     "modele": 3.02,
+     "naif": 10.24
+    },
+    {
+     "type": "week-end",
+     "n": 252,
+     "modele": 3.92,
+     "naif": 5.77
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 103,
+     "modele": 5.28,
+     "naif": 7.07
+    }
+   ],
+   "1": [
+    {
+     "type": "férié ou pont",
+     "n": 7,
+     "modele": 14.68,
+     "naif": 46.38
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 3.47,
+     "naif": 6.93
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 2.14,
+     "naif": 10.24
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 4.15,
+     "naif": 5.77
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 5.35,
+     "naif": 6.84
+    }
+   ],
+   "2": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 14.93,
+     "naif": 54.24
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 3.32,
+     "naif": 6.93
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 2.36,
+     "naif": 10.24
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 3.87,
+     "naif": 5.77
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 5.33,
+     "naif": 6.84
+    }
+   ],
+   "3": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 14.53,
+     "naif": 54.24
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 3.33,
+     "naif": 6.93
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 2.86,
+     "naif": 10.24
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 3.77,
+     "naif": 5.77
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 15,
+     "modele": 5.67,
+     "naif": 7.2
+    }
+   ],
+   "4": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 14.08,
+     "naif": 54.24
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 3.47,
+     "naif": 6.93
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.1,
+     "naif": 10.24
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 3.62,
+     "naif": 5.77
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 4.89,
+     "naif": 7.16
+    }
+   ],
+   "5": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 13.63,
+     "naif": 54.24
+    },
+    {
+     "type": "jour ouvré",
+     "n": 101,
+     "modele": 3.48,
+     "naif": 6.83
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.25,
+     "naif": 10.24
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 3.76,
+     "naif": 5.77
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 5.17,
+     "naif": 7.16
+    }
+   ],
+   "6": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 13.7,
+     "naif": 54.24
+    },
+    {
+     "type": "jour ouvré",
+     "n": 100,
+     "modele": 3.44,
+     "naif": 6.83
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.57,
+     "naif": 10.24
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 4.17,
+     "naif": 5.77
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 4.75,
+     "naif": 7.16
+    }
+   ],
+   "7": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 13.09,
+     "naif": 54.24
+    },
+    {
+     "type": "jour ouvré",
+     "n": 99,
+     "modele": 3.41,
+     "naif": 6.61
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.84,
+     "naif": 10.24
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 4.12,
+     "naif": 5.77
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 5.74,
+     "naif": 7.16
+    }
+   ]
+  }
+ },
+ "Saint-Lazare": {
+  "global": {
+   "modele": 4.28,
+   "naif": 7.96,
+   "naif4": 9.45,
+   "couverture": 85.8
+  },
+  "par_horizon": {
+   "1": {
+    "modele": 3.92,
+    "naif": 7.93,
+    "naif4": 9.6
+   },
+   "2": {
+    "modele": 4.09,
+    "naif": 7.96,
+    "naif4": 9.49
+   },
+   "3": {
+    "modele": 4.25,
+    "naif": 7.98,
+    "naif4": 9.45
+   },
+   "4": {
+    "modele": 4.41,
+    "naif": 7.99,
+    "naif4": 9.43
+   },
+   "5": {
+    "modele": 4.47,
+    "naif": 7.96,
+    "naif4": 9.46
+   },
+   "6": {
+    "modele": 4.5,
+    "naif": 7.98,
+    "naif4": 9.39
+   },
+   "7": {
+    "modele": 4.36,
+    "naif": 7.9,
+    "naif4": 9.34
+   }
+  },
+  "par_type": {
+   "tous": [
+    {
+     "type": "férié ou pont",
+     "n": 43,
+     "modele": 12.19,
+     "naif": 54.56
+    },
+    {
+     "type": "jour ouvré",
+     "n": 708,
+     "modele": 4.02,
+     "naif": 7.09
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 133,
+     "modele": 3.08,
+     "naif": 6.62
+    },
+    {
+     "type": "week-end",
+     "n": 252,
+     "modele": 5.68,
+     "naif": 6.45
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 103,
+     "modele": 2.95,
+     "naif": 4.93
+    }
+   ],
+   "1": [
+    {
+     "type": "férié ou pont",
+     "n": 7,
+     "modele": 9.18,
+     "naif": 47.45
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 3.69,
+     "naif": 7.12
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 2.65,
+     "naif": 6.62
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 5.53,
+     "naif": 6.45
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 2.7,
+     "naif": 4.85
+    }
+   ],
+   "2": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 11.6,
+     "naif": 55.96
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 3.83,
+     "naif": 7.12
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 2.68,
+     "naif": 6.62
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 5.67,
+     "naif": 6.45
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 2.91,
+     "naif": 4.85
+    }
+   ],
+   "3": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 12.53,
+     "naif": 55.96
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 3.98,
+     "naif": 7.12
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.05,
+     "naif": 6.62
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 5.76,
+     "naif": 6.45
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 15,
+     "modele": 2.61,
+     "naif": 5.02
+    }
+   ],
+   "4": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 13.5,
+     "naif": 55.96
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 4.16,
+     "naif": 7.12
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.21,
+     "naif": 6.62
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 5.65,
+     "naif": 6.45
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 2.83,
+     "naif": 4.95
+    }
+   ],
+   "5": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 12.17,
+     "naif": 55.96
+    },
+    {
+     "type": "jour ouvré",
+     "n": 101,
+     "modele": 4.26,
+     "naif": 7.08
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.35,
+     "naif": 6.62
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 5.68,
+     "naif": 6.45
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 2.83,
+     "naif": 4.95
+    }
+   ],
+   "6": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 13.25,
+     "naif": 55.96
+    },
+    {
+     "type": "jour ouvré",
+     "n": 100,
+     "modele": 4.22,
+     "naif": 7.1
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.21,
+     "naif": 6.62
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 5.76,
+     "naif": 6.45
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 3.46,
+     "naif": 4.95
+    }
+   ],
+   "7": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 13.67,
+     "naif": 55.96
+    },
+    {
+     "type": "jour ouvré",
+     "n": 99,
+     "modele": 3.99,
+     "naif": 6.97
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.39,
+     "naif": 6.62
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 5.7,
+     "naif": 6.45
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 3.35,
+     "naif": 4.95
+    }
+   ]
+  }
+ },
+ "Châtelet - Les Halles": {
+  "global": {
+   "modele": 7.31,
+   "naif": 9.28,
+   "naif4": 10.12,
+   "couverture": 75.3
+  },
+  "par_horizon": {
+   "1": {
+    "modele": 6.86,
+    "naif": 9.33,
+    "naif4": 10.28
+   },
+   "2": {
+    "modele": 6.98,
+    "naif": 9.37,
+    "naif4": 10.26
+   },
+   "3": {
+    "modele": 7.2,
+    "naif": 9.41,
+    "naif4": 10.2
+   },
+   "4": {
+    "modele": 7.5,
+    "naif": 9.39,
+    "naif4": 10.15
+   },
+   "5": {
+    "modele": 7.51,
+    "naif": 9.3,
+    "naif4": 10.06
+   },
+   "6": {
+    "modele": 7.58,
+    "naif": 9.16,
+    "naif4": 9.94
+   },
+   "7": {
+    "modele": 7.56,
+    "naif": 9.01,
+    "naif4": 9.93
+   }
+  },
+  "par_type": {
+   "tous": [
+    {
+     "type": "férié ou pont",
+     "n": 43,
+     "modele": 20.48,
+     "naif": 26.19
+    },
+    {
+     "type": "jour ouvré",
+     "n": 708,
+     "modele": 5.48,
+     "naif": 7.11
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 133,
+     "modele": 13.5,
+     "naif": 13.36
+    },
+    {
+     "type": "week-end",
+     "n": 252,
+     "modele": 7.37,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 103,
+     "modele": 8.62,
+     "naif": 9.4
+    }
+   ],
+   "1": [
+    {
+     "type": "férié ou pont",
+     "n": 7,
+     "modele": 15.78,
+     "naif": 22.84
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.71,
+     "naif": 7.29
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 10.57,
+     "naif": 13.36
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 6.69,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 7.68,
+     "naif": 9.22
+    }
+   ],
+   "2": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 17.41,
+     "naif": 26.86
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.62,
+     "naif": 7.29
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 11.37,
+     "naif": 13.36
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 6.97,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 8.26,
+     "naif": 9.22
+    }
+   ],
+   "3": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 18.68,
+     "naif": 26.86
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.65,
+     "naif": 7.29
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 12.33,
+     "naif": 13.36
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 7.29,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 15,
+     "modele": 8.46,
+     "naif": 9.73
+    }
+   ],
+   "4": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 22.33,
+     "naif": 26.86
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.71,
+     "naif": 7.29
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 13.41,
+     "naif": 13.36
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 7.48,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 8.77,
+     "naif": 9.41
+    }
+   ],
+   "5": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 22.73,
+     "naif": 26.86
+    },
+    {
+     "type": "jour ouvré",
+     "n": 101,
+     "modele": 5.44,
+     "naif": 7.13
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 14.61,
+     "naif": 13.36
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 7.57,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 9.02,
+     "naif": 9.41
+    }
+   ],
+   "6": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 23.5,
+     "naif": 26.86
+    },
+    {
+     "type": "jour ouvré",
+     "n": 100,
+     "modele": 5.26,
+     "naif": 6.87
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 15.64,
+     "naif": 13.36
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 7.77,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 9.11,
+     "naif": 9.41
+    }
+   ],
+   "7": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 23.88,
+     "naif": 26.86
+    },
+    {
+     "type": "jour ouvré",
+     "n": 99,
+     "modele": 4.98,
+     "naif": 6.61
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 16.58,
+     "naif": 13.36
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 7.85,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 9.25,
+     "naif": 9.41
+    }
+   ]
+  }
+ },
+ "La Défense": {
+  "global": {
+   "modele": 4.44,
+   "naif": 9.66,
+   "naif4": 11.63,
+   "couverture": 86.0
+  },
+  "par_horizon": {
+   "1": {
+    "modele": 4.32,
+    "naif": 9.78,
+    "naif4": 11.95
+   },
+   "2": {
+    "modele": 4.4,
+    "naif": 9.77,
+    "naif4": 11.73
+   },
+   "3": {
+    "modele": 4.41,
+    "naif": 9.75,
+    "naif4": 11.6
+   },
+   "4": {
+    "modele": 4.45,
+    "naif": 9.71,
+    "naif4": 11.52
+   },
+   "5": {
+    "modele": 4.57,
+    "naif": 9.58,
+    "naif4": 11.6
+   },
+   "6": {
+    "modele": 4.57,
+    "naif": 9.56,
+    "naif4": 11.56
+   },
+   "7": {
+    "modele": 4.39,
+    "naif": 9.49,
+    "naif4": 11.42
+   }
+  },
+  "par_type": {
+   "tous": [
+    {
+     "type": "férié ou pont",
+     "n": 43,
+     "modele": 11.19,
+     "naif": 88.76
+    },
+    {
+     "type": "jour ouvré",
+     "n": 708,
+     "modele": 4.15,
+     "naif": 8.38
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 133,
+     "modele": 3.08,
+     "naif": 8.25
+    },
+    {
+     "type": "week-end",
+     "n": 252,
+     "modele": 5.97,
+     "naif": 6.43
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 103,
+     "modele": 5.88,
+     "naif": 8.22
+    }
+   ],
+   "1": [
+    {
+     "type": "férié ou pont",
+     "n": 7,
+     "modele": 8.62,
+     "naif": 78.26
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 4.03,
+     "naif": 8.49
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 2.78,
+     "naif": 8.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 5.58,
+     "naif": 6.43
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 7.45,
+     "naif": 9.19
+    }
+   ],
+   "2": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 11.59,
+     "naif": 90.84
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 4.07,
+     "naif": 8.49
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 2.81,
+     "naif": 8.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 5.73,
+     "naif": 6.43
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 7.39,
+     "naif": 9.19
+    }
+   ],
+   "3": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 12.52,
+     "naif": 90.84
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 4.13,
+     "naif": 8.49
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 2.98,
+     "naif": 8.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 5.79,
+     "naif": 6.43
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 15,
+     "modele": 5.81,
+     "naif": 8.62
+    }
+   ],
+   "4": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 13.14,
+     "naif": 90.84
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 4.19,
+     "naif": 8.49
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.06,
+     "naif": 8.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 6.02,
+     "naif": 6.43
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 4.63,
+     "naif": 7.57
+    }
+   ],
+   "5": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 13.0,
+     "naif": 90.84
+    },
+    {
+     "type": "jour ouvré",
+     "n": 101,
+     "modele": 4.26,
+     "naif": 8.31
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.24,
+     "naif": 8.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 6.2,
+     "naif": 6.43
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 5.15,
+     "naif": 7.57
+    }
+   ],
+   "6": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 10.54,
+     "naif": 90.84
+    },
+    {
+     "type": "jour ouvré",
+     "n": 100,
+     "modele": 4.34,
+     "naif": 8.26
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.22,
+     "naif": 8.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 6.25,
+     "naif": 6.43
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 4.91,
+     "naif": 7.57
+    }
+   ],
+   "7": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 9.44,
+     "naif": 90.84
+    },
+    {
+     "type": "jour ouvré",
+     "n": 99,
+     "modele": 4.05,
+     "naif": 8.15
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.45,
+     "naif": 8.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 6.19,
+     "naif": 6.43
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 5.47,
+     "naif": 7.57
+    }
+   ]
+  }
+ },
+ "Gare du Nord": {
+  "global": {
+   "modele": 6.99,
+   "naif": 9.86,
+   "naif4": 12.21,
+   "couverture": 79.4
+  },
+  "par_horizon": {
+   "1": {
+    "modele": 6.32,
+    "naif": 9.81,
+    "naif4": 12.25
+   },
+   "2": {
+    "modele": 6.77,
+    "naif": 9.83,
+    "naif4": 12.21
+   },
+   "3": {
+    "modele": 7.0,
+    "naif": 9.84,
+    "naif4": 12.21
+   },
+   "4": {
+    "modele": 7.1,
+    "naif": 9.86,
+    "naif4": 12.22
+   },
+   "5": {
+    "modele": 7.13,
+    "naif": 9.88,
+    "naif4": 12.22
+   },
+   "6": {
+    "modele": 7.2,
+    "naif": 9.9,
+    "naif4": 12.2
+   },
+   "7": {
+    "modele": 7.38,
+    "naif": 9.89,
+    "naif4": 12.16
+   }
+  },
+  "par_type": {
+   "tous": [
+    {
+     "type": "férié ou pont",
+     "n": 43,
+     "modele": 8.47,
+     "naif": 35.94
+    },
+    {
+     "type": "jour ouvré",
+     "n": 708,
+     "modele": 6.38,
+     "naif": 8.63
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 133,
+     "modele": 4.62,
+     "naif": 7.48
+    },
+    {
+     "type": "week-end",
+     "n": 252,
+     "modele": 11.36,
+     "naif": 13.31
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 103,
+     "modele": 5.45,
+     "naif": 6.19
+    }
+   ],
+   "1": [
+    {
+     "type": "férié ou pont",
+     "n": 7,
+     "modele": 8.08,
+     "naif": 33.47
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.51,
+     "naif": 8.61
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 4.41,
+     "naif": 7.48
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 10.97,
+     "naif": 13.31
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 5.1,
+     "naif": 6.07
+    }
+   ],
+   "2": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 8.52,
+     "naif": 36.39
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 6.1,
+     "naif": 8.61
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 4.46,
+     "naif": 7.48
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 11.39,
+     "naif": 13.31
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 5.08,
+     "naif": 6.07
+    }
+   ],
+   "3": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 8.94,
+     "naif": 36.39
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 6.43,
+     "naif": 8.61
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 4.51,
+     "naif": 7.48
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 11.36,
+     "naif": 13.31
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 15,
+     "modele": 5.26,
+     "naif": 6.09
+    }
+   ],
+   "4": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 9.51,
+     "naif": 36.39
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 6.46,
+     "naif": 8.61
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 4.63,
+     "naif": 7.48
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 11.48,
+     "naif": 13.31
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 5.62,
+     "naif": 6.27
+    }
+   ],
+   "5": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 8.34,
+     "naif": 36.39
+    },
+    {
+     "type": "jour ouvré",
+     "n": 101,
+     "modele": 6.51,
+     "naif": 8.64
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 4.75,
+     "naif": 7.48
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 11.56,
+     "naif": 13.31
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 5.65,
+     "naif": 6.27
+    }
+   ],
+   "6": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 7.23,
+     "naif": 36.39
+    },
+    {
+     "type": "jour ouvré",
+     "n": 100,
+     "modele": 6.73,
+     "naif": 8.67
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 4.82,
+     "naif": 7.48
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 11.23,
+     "naif": 13.31
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 5.8,
+     "naif": 6.27
+    }
+   ],
+   "7": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 8.72,
+     "naif": 36.39
+    },
+    {
+     "type": "jour ouvré",
+     "n": 99,
+     "modele": 6.89,
+     "naif": 8.64
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 4.72,
+     "naif": 7.48
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 11.56,
+     "naif": 13.31
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 5.72,
+     "naif": 6.27
+    }
+   ]
+  }
+ },
+ "Gare de Lyon": {
+  "global": {
+   "modele": 6.33,
+   "naif": 9.32,
+   "naif4": 9.46,
+   "couverture": 78.5
+  },
+  "par_horizon": {
+   "1": {
+    "modele": 6.13,
+    "naif": 9.28,
+    "naif4": 9.52
+   },
+   "2": {
+    "modele": 6.29,
+    "naif": 9.31,
+    "naif4": 9.43
+   },
+   "3": {
+    "modele": 6.4,
+    "naif": 9.34,
+    "naif4": 9.45
+   },
+   "4": {
+    "modele": 6.41,
+    "naif": 9.37,
+    "naif4": 9.47
+   },
+   "5": {
+    "modele": 6.49,
+    "naif": 9.32,
+    "naif4": 9.49
+   },
+   "6": {
+    "modele": 6.31,
+    "naif": 9.35,
+    "naif4": 9.46
+   },
+   "7": {
+    "modele": 6.24,
+    "naif": 9.25,
+    "naif4": 9.41
+   }
+  },
+  "par_type": {
+   "tous": [
+    {
+     "type": "férié ou pont",
+     "n": 43,
+     "modele": 20.78,
+     "naif": 55.16
+    },
+    {
+     "type": "jour ouvré",
+     "n": 708,
+     "modele": 5.2,
+     "naif": 7.61
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 133,
+     "modele": 3.07,
+     "naif": 4.22
+    },
+    {
+     "type": "week-end",
+     "n": 252,
+     "modele": 8.89,
+     "naif": 11.92
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 103,
+     "modele": 11.22,
+     "naif": 11.03
+    }
+   ],
+   "1": [
+    {
+     "type": "férié ou pont",
+     "n": 7,
+     "modele": 17.82,
+     "naif": 48.16
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.04,
+     "naif": 7.67
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.26,
+     "naif": 4.22
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 8.61,
+     "naif": 11.92
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 10.38,
+     "naif": 10.33
+    }
+   ],
+   "2": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 22.33,
+     "naif": 56.54
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.17,
+     "naif": 7.67
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.12,
+     "naif": 4.22
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 8.8,
+     "naif": 11.92
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 10.49,
+     "naif": 10.33
+    }
+   ],
+   "3": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 23.08,
+     "naif": 56.54
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.24,
+     "naif": 7.67
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.11,
+     "naif": 4.22
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 8.87,
+     "naif": 11.92
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 15,
+     "modele": 11.32,
+     "naif": 10.81
+    }
+   ],
+   "4": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 22.31,
+     "naif": 56.54
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.24,
+     "naif": 7.67
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.08,
+     "naif": 4.22
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 9.03,
+     "naif": 11.92
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 11.66,
+     "naif": 11.48
+    }
+   ],
+   "5": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 21.16,
+     "naif": 56.54
+    },
+    {
+     "type": "jour ouvré",
+     "n": 101,
+     "modele": 5.43,
+     "naif": 7.56
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 2.97,
+     "naif": 4.22
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 9.03,
+     "naif": 11.92
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 11.57,
+     "naif": 11.48
+    }
+   ],
+   "6": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 19.64,
+     "naif": 56.54
+    },
+    {
+     "type": "jour ouvré",
+     "n": 100,
+     "modele": 5.22,
+     "naif": 7.59
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 2.93,
+     "naif": 4.22
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 8.92,
+     "naif": 11.92
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 11.79,
+     "naif": 11.48
+    }
+   ],
+   "7": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 19.67,
+     "naif": 56.54
+    },
+    {
+     "type": "jour ouvré",
+     "n": 99,
+     "modele": 5.09,
+     "naif": 7.44
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.04,
+     "naif": 4.22
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 8.98,
+     "naif": 11.92
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 11.52,
+     "naif": 11.48
+    }
+   ]
+  }
+ },
+ "Montparnasse": {
+  "global": {
+   "modele": 6.57,
+   "naif": 9.23,
+   "naif4": 9.0,
+   "couverture": 80.8
+  },
+  "par_horizon": {
+   "1": {
+    "modele": 6.25,
+    "naif": 9.2,
+    "naif4": 9.04
+   },
+   "2": {
+    "modele": 6.37,
+    "naif": 9.23,
+    "naif4": 8.96
+   },
+   "3": {
+    "modele": 6.61,
+    "naif": 9.23,
+    "naif4": 8.98
+   },
+   "4": {
+    "modele": 6.75,
+    "naif": 9.25,
+    "naif4": 9.0
+   },
+   "5": {
+    "modele": 6.74,
+    "naif": 9.26,
+    "naif4": 9.05
+   },
+   "6": {
+    "modele": 6.76,
+    "naif": 9.24,
+    "naif4": 9.0
+   },
+   "7": {
+    "modele": 6.56,
+    "naif": 9.19,
+    "naif4": 8.94
+   }
+  },
+  "par_type": {
+   "tous": [
+    {
+     "type": "férié ou pont",
+     "n": 43,
+     "modele": 11.68,
+     "naif": 32.81
+    },
+    {
+     "type": "jour ouvré",
+     "n": 708,
+     "modele": 5.26,
+     "naif": 7.96
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 133,
+     "modele": 7.03,
+     "naif": 7.75
+    },
+    {
+     "type": "week-end",
+     "n": 252,
+     "modele": 10.26,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 103,
+     "modele": 6.42,
+     "naif": 8.77
+    }
+   ],
+   "1": [
+    {
+     "type": "férié ou pont",
+     "n": 7,
+     "modele": 8.32,
+     "naif": 28.7
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.17,
+     "naif": 7.98
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 6.04,
+     "naif": 7.75
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 9.94,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 6.17,
+     "naif": 8.7
+    }
+   ],
+   "2": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 10.67,
+     "naif": 33.62
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.31,
+     "naif": 7.98
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 6.31,
+     "naif": 7.75
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 9.75,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 6.03,
+     "naif": 8.7
+    }
+   ],
+   "3": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 11.98,
+     "naif": 33.62
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.36,
+     "naif": 7.98
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 6.88,
+     "naif": 7.75
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 10.16,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 15,
+     "modele": 6.54,
+     "naif": 8.64
+    }
+   ],
+   "4": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 14.01,
+     "naif": 33.62
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.47,
+     "naif": 7.98
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 7.24,
+     "naif": 7.75
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 10.01,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 6.66,
+     "naif": 8.85
+    }
+   ],
+   "5": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 13.43,
+     "naif": 33.62
+    },
+    {
+     "type": "jour ouvré",
+     "n": 101,
+     "modele": 5.31,
+     "naif": 7.99
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 7.48,
+     "naif": 7.75
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 10.44,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 6.54,
+     "naif": 8.85
+    }
+   ],
+   "6": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 12.6,
+     "naif": 33.62
+    },
+    {
+     "type": "jour ouvré",
+     "n": 100,
+     "modele": 5.22,
+     "naif": 7.95
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 7.54,
+     "naif": 7.75
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 10.81,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 6.78,
+     "naif": 8.85
+    }
+   ],
+   "7": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 11.36,
+     "naif": 33.62
+    },
+    {
+     "type": "jour ouvré",
+     "n": 99,
+     "modele": 4.99,
+     "naif": 7.85
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 7.75,
+     "naif": 7.75
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 10.71,
+     "naif": 11.22
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 6.29,
+     "naif": 8.85
+    }
+   ]
+  }
+ },
+ "Gare de l'Est": {
+  "global": {
+   "modele": 7.62,
+   "naif": 11.2,
+   "naif4": 12.63,
+   "couverture": 75.0
+  },
+  "par_horizon": {
+   "1": {
+    "modele": 7.15,
+    "naif": 11.16,
+    "naif4": 12.78
+   },
+   "2": {
+    "modele": 7.48,
+    "naif": 11.2,
+    "naif4": 12.67
+   },
+   "3": {
+    "modele": 7.73,
+    "naif": 11.22,
+    "naif4": 12.65
+   },
+   "4": {
+    "modele": 7.76,
+    "naif": 11.21,
+    "naif4": 12.61
+   },
+   "5": {
+    "modele": 7.74,
+    "naif": 11.23,
+    "naif4": 12.64
+   },
+   "6": {
+    "modele": 7.84,
+    "naif": 11.23,
+    "naif4": 12.54
+   },
+   "7": {
+    "modele": 7.63,
+    "naif": 11.17,
+    "naif4": 12.49
+   }
+  },
+  "par_type": {
+   "tous": [
+    {
+     "type": "férié ou pont",
+     "n": 43,
+     "modele": 17.93,
+     "naif": 54.16
+    },
+    {
+     "type": "jour ouvré",
+     "n": 708,
+     "modele": 5.74,
+     "naif": 8.78
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 133,
+     "modele": 6.43,
+     "naif": 8.61
+    },
+    {
+     "type": "week-end",
+     "n": 252,
+     "modele": 12.94,
+     "naif": 15.68
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 103,
+     "modele": 13.46,
+     "naif": 15.48
+    }
+   ],
+   "1": [
+    {
+     "type": "férié ou pont",
+     "n": 7,
+     "modele": 12.65,
+     "naif": 46.82
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.46,
+     "naif": 8.79
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 5.46,
+     "naif": 8.61
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 12.81,
+     "naif": 15.68
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 12.18,
+     "naif": 14.97
+    }
+   ],
+   "2": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 17.0,
+     "naif": 55.63
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.64,
+     "naif": 8.79
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 6.03,
+     "naif": 8.61
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 13.14,
+     "naif": 15.68
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 12.65,
+     "naif": 14.97
+    }
+   ],
+   "3": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 18.22,
+     "naif": 55.63
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.85,
+     "naif": 8.79
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 6.5,
+     "naif": 8.61
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 13.13,
+     "naif": 15.68
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 15,
+     "modele": 13.61,
+     "naif": 15.74
+    }
+   ],
+   "4": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 19.26,
+     "naif": 55.63
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.98,
+     "naif": 8.79
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 6.58,
+     "naif": 8.61
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 12.83,
+     "naif": 15.68
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 13.33,
+     "naif": 15.7
+    }
+   ],
+   "5": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 19.92,
+     "naif": 55.63
+    },
+    {
+     "type": "jour ouvré",
+     "n": 101,
+     "modele": 5.9,
+     "naif": 8.8
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 6.69,
+     "naif": 8.61
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 12.61,
+     "naif": 15.68
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 13.77,
+     "naif": 15.7
+    }
+   ],
+   "6": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 19.99,
+     "naif": 55.63
+    },
+    {
+     "type": "jour ouvré",
+     "n": 100,
+     "modele": 5.85,
+     "naif": 8.79
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 6.84,
+     "naif": 8.61
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 13.01,
+     "naif": 15.68
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 14.49,
+     "naif": 15.7
+    }
+   ],
+   "7": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 19.55,
+     "naif": 55.63
+    },
+    {
+     "type": "jour ouvré",
+     "n": 99,
+     "modele": 5.51,
+     "naif": 8.68
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 6.94,
+     "naif": 8.61
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 13.08,
+     "naif": 15.68
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 14.46,
+     "naif": 15.7
+    }
+   ]
+  }
+ },
+ "Saint-Michel Notre-Dame": {
+  "global": {
+   "modele": 8.98,
+   "naif": 11.32,
+   "naif4": 11.37,
+   "couverture": 75.4
+  },
+  "par_horizon": {
+   "1": {
+    "modele": 8.51,
+    "naif": 11.35,
+    "naif4": 11.36
+   },
+   "2": {
+    "modele": 8.75,
+    "naif": 11.35,
+    "naif4": 11.38
+   },
+   "3": {
+    "modele": 9.01,
+    "naif": 11.4,
+    "naif4": 11.44
+   },
+   "4": {
+    "modele": 9.15,
+    "naif": 11.37,
+    "naif4": 11.44
+   },
+   "5": {
+    "modele": 9.16,
+    "naif": 11.35,
+    "naif4": 11.42
+   },
+   "6": {
+    "modele": 9.23,
+    "naif": 11.21,
+    "naif4": 11.29
+   },
+   "7": {
+    "modele": 9.08,
+    "naif": 11.17,
+    "naif4": 11.25
+   }
+  },
+  "par_type": {
+   "tous": [
+    {
+     "type": "férié ou pont",
+     "n": 43,
+     "modele": 14.78,
+     "naif": 27.6
+    },
+    {
+     "type": "jour ouvré",
+     "n": 708,
+     "modele": 6.11,
+     "naif": 7.73
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 133,
+     "modele": 11.12,
+     "naif": 15.37
+    },
+    {
+     "type": "week-end",
+     "n": 252,
+     "modele": 16.38,
+     "naif": 18.07
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 103,
+     "modele": 10.87,
+     "naif": 13.87
+    }
+   ],
+   "1": [
+    {
+     "type": "férié ou pont",
+     "n": 7,
+     "modele": 12.2,
+     "naif": 25.21
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 6.23,
+     "naif": 7.85
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 8.57,
+     "naif": 15.37
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 15.31,
+     "naif": 18.07
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 10.3,
+     "naif": 13.43
+    }
+   ],
+   "2": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 12.68,
+     "naif": 28.07
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 6.31,
+     "naif": 7.85
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 9.41,
+     "naif": 15.37
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 15.78,
+     "naif": 18.07
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 10.68,
+     "naif": 13.43
+    }
+   ],
+   "3": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 12.92,
+     "naif": 28.07
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 6.43,
+     "naif": 7.85
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 10.1,
+     "naif": 15.37
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 16.11,
+     "naif": 18.07
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 15,
+     "modele": 11.69,
+     "naif": 14.27
+    }
+   ],
+   "4": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 14.65,
+     "naif": 28.07
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 6.37,
+     "naif": 7.85
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 11.14,
+     "naif": 15.37
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 16.47,
+     "naif": 18.07
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 11.19,
+     "naif": 14.02
+    }
+   ],
+   "5": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 14.35,
+     "naif": 28.07
+    },
+    {
+     "type": "jour ouvré",
+     "n": 101,
+     "modele": 6.2,
+     "naif": 7.78
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 11.85,
+     "naif": 15.37
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 16.76,
+     "naif": 18.07
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 10.93,
+     "naif": 14.02
+    }
+   ],
+   "6": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 17.59,
+     "naif": 28.07
+    },
+    {
+     "type": "jour ouvré",
+     "n": 100,
+     "modele": 5.87,
+     "naif": 7.53
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 12.88,
+     "naif": 15.37
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 17.18,
+     "naif": 18.07
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 10.67,
+     "naif": 14.02
+    }
+   ],
+   "7": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 19.59,
+     "naif": 28.07
+    },
+    {
+     "type": "jour ouvré",
+     "n": 99,
+     "modele": 5.37,
+     "naif": 7.44
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 13.91,
+     "naif": 15.37
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 17.08,
+     "naif": 18.07
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 10.66,
+     "naif": 14.02
+    }
+   ]
+  }
+ },
+ "République": {
+  "global": {
+   "modele": 6.04,
+   "naif": 8.38,
+   "naif4": 9.22,
+   "couverture": 81.2
+  },
+  "par_horizon": {
+   "1": {
+    "modele": 6.02,
+    "naif": 8.42,
+    "naif4": 9.41
+   },
+   "2": {
+    "modele": 5.99,
+    "naif": 8.41,
+    "naif4": 9.27
+   },
+   "3": {
+    "modele": 6.1,
+    "naif": 8.36,
+    "naif4": 9.21
+   },
+   "4": {
+    "modele": 6.13,
+    "naif": 8.38,
+    "naif4": 9.17
+   },
+   "5": {
+    "modele": 6.09,
+    "naif": 8.41,
+    "naif4": 9.16
+   },
+   "6": {
+    "modele": 6.02,
+    "naif": 8.45,
+    "naif4": 9.17
+   },
+   "7": {
+    "modele": 5.92,
+    "naif": 8.22,
+    "naif4": 9.17
+   }
+  },
+  "par_type": {
+   "tous": [
+    {
+     "type": "férié ou pont",
+     "n": 43,
+     "modele": 19.0,
+     "naif": 29.26
+    },
+    {
+     "type": "jour ouvré",
+     "n": 708,
+     "modele": 3.76,
+     "naif": 5.89
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 133,
+     "modele": 3.59,
+     "naif": 6.25
+    },
+    {
+     "type": "week-end",
+     "n": 252,
+     "modele": 10.93,
+     "naif": 12.64
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 103,
+     "modele": 11.5,
+     "naif": 13.64
+    }
+   ],
+   "1": [
+    {
+     "type": "férié ou pont",
+     "n": 7,
+     "modele": 18.5,
+     "naif": 27.24
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 3.74,
+     "naif": 5.92
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.28,
+     "naif": 6.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 11.0,
+     "naif": 12.64
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 10.96,
+     "naif": 13.56
+    }
+   ],
+   "2": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 19.9,
+     "naif": 29.65
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 3.7,
+     "naif": 5.92
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.36,
+     "naif": 6.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 10.93,
+     "naif": 12.64
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 11.26,
+     "naif": 13.56
+    }
+   ],
+   "3": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 18.72,
+     "naif": 29.65
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 3.93,
+     "naif": 5.92
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.54,
+     "naif": 6.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 10.93,
+     "naif": 12.64
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 15,
+     "modele": 11.32,
+     "naif": 13.22
+    }
+   ],
+   "4": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 19.17,
+     "naif": 29.65
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 3.9,
+     "naif": 5.92
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.53,
+     "naif": 6.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 11.11,
+     "naif": 12.64
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 11.51,
+     "naif": 13.79
+    }
+   ],
+   "5": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 18.29,
+     "naif": 29.65
+    },
+    {
+     "type": "jour ouvré",
+     "n": 101,
+     "modele": 3.81,
+     "naif": 5.95
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.68,
+     "naif": 6.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 11.16,
+     "naif": 12.64
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 11.66,
+     "naif": 13.79
+    }
+   ],
+   "6": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 19.42,
+     "naif": 29.65
+    },
+    {
+     "type": "jour ouvré",
+     "n": 100,
+     "modele": 3.74,
+     "naif": 5.99
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.77,
+     "naif": 6.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 10.7,
+     "naif": 12.64
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 11.76,
+     "naif": 13.79
+    }
+   ],
+   "7": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 19.11,
+     "naif": 29.65
+    },
+    {
+     "type": "jour ouvré",
+     "n": 99,
+     "modele": 3.5,
+     "naif": 5.6
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 3.93,
+     "naif": 6.25
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 10.7,
+     "naif": 12.64
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 12.14,
+     "naif": 13.79
+    }
+   ]
+  }
+ },
+ "Bastille": {
+  "global": {
+   "modele": 7.94,
+   "naif": 11.57,
+   "naif4": 10.9,
+   "couverture": 75.6
+  },
+  "par_horizon": {
+   "1": {
+    "modele": 8.01,
+    "naif": 11.54,
+    "naif4": 11.07
+   },
+   "2": {
+    "modele": 7.89,
+    "naif": 11.54,
+    "naif4": 10.96
+   },
+   "3": {
+    "modele": 8.05,
+    "naif": 11.54,
+    "naif4": 10.89
+   },
+   "4": {
+    "modele": 8.08,
+    "naif": 11.58,
+    "naif4": 10.84
+   },
+   "5": {
+    "modele": 7.97,
+    "naif": 11.62,
+    "naif4": 10.84
+   },
+   "6": {
+    "modele": 7.8,
+    "naif": 11.68,
+    "naif4": 10.84
+   },
+   "7": {
+    "modele": 7.77,
+    "naif": 11.46,
+    "naif4": 10.85
+   }
+  },
+  "par_type": {
+   "tous": [
+    {
+     "type": "férié ou pont",
+     "n": 43,
+     "modele": 22.11,
+     "naif": 26.37
+    },
+    {
+     "type": "jour ouvré",
+     "n": 708,
+     "modele": 5.18,
+     "naif": 7.62
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 133,
+     "modele": 6.6,
+     "naif": 9.53
+    },
+    {
+     "type": "week-end",
+     "n": 252,
+     "modele": 12.31,
+     "naif": 18.34
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 103,
+     "modele": 15.18,
+     "naif": 22.84
+    }
+   ],
+   "1": [
+    {
+     "type": "férié ou pont",
+     "n": 7,
+     "modele": 20.41,
+     "naif": 24.62
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.81,
+     "naif": 7.65
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 4.76,
+     "naif": 9.53
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 11.99,
+     "naif": 18.34
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 14.19,
+     "naif": 21.85
+    }
+   ],
+   "2": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 22.82,
+     "naif": 26.71
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.39,
+     "naif": 7.65
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 5.47,
+     "naif": 9.53
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 12.14,
+     "naif": 18.34
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 16,
+     "modele": 14.31,
+     "naif": 21.85
+    }
+   ],
+   "3": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 22.33,
+     "naif": 26.71
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.45,
+     "naif": 7.65
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 5.94,
+     "naif": 9.53
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 12.49,
+     "naif": 18.34
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 15,
+     "modele": 15.15,
+     "naif": 22.52
+    }
+   ],
+   "4": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 22.33,
+     "naif": 26.71
+    },
+    {
+     "type": "jour ouvré",
+     "n": 102,
+     "modele": 5.33,
+     "naif": 7.65
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 6.61,
+     "naif": 9.53
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 12.54,
+     "naif": 18.34
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 15.66,
+     "naif": 23.48
+    }
+   ],
+   "5": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 22.37,
+     "naif": 26.71
+    },
+    {
+     "type": "jour ouvré",
+     "n": 101,
+     "modele": 4.96,
+     "naif": 7.69
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 7.41,
+     "naif": 9.53
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 12.6,
+     "naif": 18.34
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 15.8,
+     "naif": 23.48
+    }
+   ],
+   "6": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 22.5,
+     "naif": 26.71
+    },
+    {
+     "type": "jour ouvré",
+     "n": 100,
+     "modele": 4.74,
+     "naif": 7.74
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 7.74,
+     "naif": 9.53
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 12.13,
+     "naif": 18.34
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 15.77,
+     "naif": 23.48
+    }
+   ],
+   "7": [
+    {
+     "type": "férié ou pont",
+     "n": 6,
+     "modele": 22.3,
+     "naif": 26.71
+    },
+    {
+     "type": "jour ouvré",
+     "n": 99,
+     "modele": 4.58,
+     "naif": 7.34
+    },
+    {
+     "type": "jour ouvré (vacances)",
+     "n": 19,
+     "modele": 8.23,
+     "naif": 9.53
+    },
+    {
+     "type": "week-end",
+     "n": 36,
+     "modele": 12.26,
+     "naif": 18.34
+    },
+    {
+     "type": "week-end (vacances)",
+     "n": 14,
+     "modele": 15.57,
+     "naif": 23.48
+    }
+   ]
+  }
+ }
+}

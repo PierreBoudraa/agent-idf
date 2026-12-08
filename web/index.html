@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent fréquentation IDF</title>
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f9f9f9;
+    --surface: #ffffff;
+    --text: #191919;
+    --text-2: #666666;
+    --border: rgba(11, 11, 11, 0.10);
+    --accent: #257de0;
+    --accent-text: #ffffff;
+    --user: #e8f1fc;
+    --warn: #a35200;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --page: #0b0b0b;
+      --surface: #191919;
+      --text: #efefef;
+      --text-2: #9c9c9c;
+      --border: rgba(255, 255, 255, 0.10);
+      --accent: #338ced;
+      --user: #15263a;
+      --warn: #f0a050;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--text);
+    font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 160px; }
+  h1 { font-size: 24px; line-height: 1.25; margin: 0 0 6px; }
+  .sous-titre { color: var(--text-2); margin: 0 0 24px; }
+  a { color: var(--accent); }
+  .suggestions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+  .suggestions button {
+    font: inherit; font-size: 14px; color: var(--text);
+    background: var(--surface); border: 1px solid var(--border); border-radius: 999px;
+    padding: 6px 14px; cursor: pointer;
+  }
+  .suggestions button:hover { border-color: var(--accent); }
+  .message { margin: 0 0 16px; padding: 12px 16px; border-radius: 12px; }
+  .message.user { background: var(--user); margin-left: 15%; }
+  .message.agent { background: var(--surface); border: 1px solid var(--border); margin-right: 5%; }
+  .message.erreur { border-color: var(--warn); color: var(--warn); }
+  .message p { margin: 0 0 8px; }
+  .message p:last-child { margin-bottom: 0; }
+  .attente { color: var(--text-2); }
+  .alerte { color: var(--warn); font-size: 14px; }
+  details { margin-top: 10px; font-size: 13px; color: var(--text-2); }
+  summary { cursor: pointer; }
+  .etape { margin: 8px 0 0; }
+  .etape code { font-size: 12.5px; }
+  pre {
+    font-size: 12px; max-height: 220px; overflow: auto; margin: 4px 0 0;
+    padding: 8px; background: var(--page); border-radius: 6px; white-space: pre-wrap;
+  }
+  .mesures { font-size: 12px; color: var(--text-2); margin-top: 8px; }
+  form {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(transparent, var(--page) 30%);
+    padding: 24px 16px 20px;
+  }
+  .saisie { max-width: 760px; margin: 0 auto; display: flex; gap: 8px; }
+  textarea {
+    flex: 1; font: inherit; color: var(--text); background: var(--surface);
+    border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; resize: none;
+  }
+  textarea:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .envoyer {
+    font: inherit; font-weight: 600; color: var(--accent-text); background: var(--accent);
+    border: 0; border-radius: 10px; padding: 0 18px; cursor: pointer;
+  }
+  .envoyer:disabled { opacity: 0.5; cursor: default; }
+  .pied { max-width: 760px; margin: 6px auto 0; font-size: 12px; color: var(--text-2); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Posez une question sur la fréquentation du métro et du RER</h1>
+  <p class="sous-titre">
+    Un agent IA répond à partir des validations quotidiennes d'Île-de-France Mobilités
+    (<span id="periode">2015 – juin 2026</span>), pour le réseau entier et ses 10 plus grands pôles.
+    Il ne calcule rien lui-même : chaque chiffre vient d'un outil Python, que vous pouvez inspecter sous la réponse.
+  </p>
+  <div class="suggestions" id="suggestions">
+    <button type="button">Quel pôle a le plus progressé entre 2024 et 2025 ?</button>
+    <button type="button">Quels ont été les 3 jours les plus calmes de 2025 sur le réseau, hors week-ends et fériés ?</button>
+    <button type="button">Combien de validations à La Défense pendant les JO de 2024, comparé à l'été 2023 ?</button>
+    <button type="button">Le modèle avait-il bien prévu le 1er mai 2026 ?</button>
+    <button type="button">Le réseau a-t-il retrouvé son niveau d'avant Covid ?</button>
+  </div>
+  <div id="conversation" aria-live="polite"></div>
+</main>
+
+<form id="formulaire">
+  <div class="saisie">
+    <textarea id="question" aria-label="Votre question" rows="2" maxlength="500" placeholder="Votre question…" required></textarea>
+    <button class="envoyer" id="envoyer" type="submit">Envoyer</button>
+  </div>
+  <p class="pied" id="pied">Les données s'arrêtent au 30 juin 2026 : l'agent ne prévoit pas l'avenir.</p>
+</form>
+
+<script>
+const conversation = document.getElementById("conversation");
+const champ = document.getElementById("question");
+const bouton = document.getElementById("envoyer");
+const historique = [];  // échanges précédents, renvoyés au serveur pour les questions de suite
+
+fetch("api/infos").then(r => r.json()).then(infos => {
+  const fr = d => new Date(d).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+  document.getElementById("periode").textContent = `du ${fr(infos.donnees.debut)} au ${fr(infos.donnees.fin)}`;
+  document.getElementById("pied").textContent =
+    `Modèle : ${infos.modele}. Les données s'arrêtent au ${fr(infos.donnees.fin)} : l'agent ne prévoit pas l'avenir. ` +
+    `${infos.limite_par_heure} questions par heure au plus.`;
+}).catch(() => {});
+
+function echapper(texte) {
+  const div = document.createElement("div");
+  div.textContent = texte;
+  return div.innerHTML;
+}
+
+// Mise en forme minimale de la réponse : paragraphes, listes « - », **gras**.
+function enHtml(texte) {
+  return texte.trim().split(/\n{2,}/).map(bloc => {
+    const lignes = bloc.split("\n");
+    const html = s => echapper(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    if (lignes.every(l => /^\s*[-*] /.test(l))) {
+      return "<ul>" + lignes.map(l => `<li>${html(l.replace(/^\s*[-*] /, ""))}</li>`).join("") + "</ul>";
+    }
+    return `<p>${lignes.map(html).join("<br>")}</p>`;
+  }).join("");
+}
+
+function ajouter(classe, html) {
+  const div = document.createElement("div");
+  div.className = `message ${classe}`;
+  div.innerHTML = html;
+  conversation.appendChild(div);
+  div.scrollIntoView({ behavior: "smooth", block: "end" });
+  return div;
+}
+
+function etapesHtml(etapes) {
+  if (!etapes.length) return "";
+  const lignes = etapes.map(e => `
+    <div class="etape">
+      <code>${echapper(e.outil)}(${echapper(JSON.stringify(e.arguments))})</code>
+      ${e.resultat.erreur ? `<br>→ erreur : ${echapper(e.resultat.erreur)}` : ""}
+      <pre>${echapper(JSON.stringify(e.resultat, null, 1))}</pre>
+    </div>`).join("");
+  const n = etapes.length;
+  return `<details><summary>${n} appel${n > 1 ? "s" : ""} d'outil : d'où viennent les chiffres</summary>${lignes}</details>`;
+}
+
+async function poser(question) {
+  question = question.trim();
+  if (!question) return;
+  ajouter("user", `<p>${echapper(question)}</p>`);
+  champ.value = "";
+  bouton.disabled = true;
+  const attente = ajouter("agent attente", "<p>L'agent cherche…</p>");
+  const debut = Date.now();
+  const minuteur = setInterval(() => {
+    attente.innerHTML = `<p>L'agent cherche… ${Math.round((Date.now() - debut) / 1000)} s</p>`;
+  }, 1000);
+
+  try {
+    const r = await fetch("api/question", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question, historique }),
+    });
+    const donnees = await r.json().catch(() => ({}));
+    if (!r.ok) {
+      const detail = typeof donnees.detail === "string" ? donnees.detail : "La question n'a pas pu être traitée.";
+      throw new Error(detail);
+    }
+    attente.className = "message agent";
+    const douteux = donnees.chiffres_non_verifies || [];
+    const alerte = douteux.length
+      ? `<p class="alerte">Attention : ${douteux.length > 1 ? "ces chiffres ne viennent" : "ce chiffre ne vient"} ` +
+        `d'aucun outil et ${douteux.length > 1 ? "peuvent" : "peut"} être faux : ${echapper(douteux.join(", "))}.</p>`
+      : "";
+    attente.innerHTML = enHtml(donnees.reponse) + alerte + etapesHtml(donnees.etapes) +
+      `<div class="mesures">${donnees.duree_s} s · ${donnees.appels_modele} appel(s) au modèle</div>`;
+    historique.push({ role: "user", content: question }, { role: "assistant", content: donnees.reponse });
+    historique.splice(0, Math.max(0, historique.length - 6));
+  } catch (e) {
+    attente.className = "message agent erreur";
+    attente.innerHTML = `<p>${echapper(e.message || "Erreur réseau.")}</p>`;
+  } finally {
+    clearInterval(minuteur);
+    bouton.disabled = false;
+    champ.focus();
+  }
+}
+
+document.getElementById("formulaire").addEventListener("submit", e => {
+  e.preventDefault();
+  if (!bouton.disabled) poser(champ.value);
+});
+champ.addEventListener("keydown", e => {
+  if (e.key === "Enter" && !e.shiftKey) {
+    e.preventDefault();
+    if (!bouton.disabled) poser(champ.value);
+  }
+});
+document.getElementById("suggestions").addEventListener("click", e => {
+  if (e.target.tagName === "BUTTON" && !bouton.disabled) poser(e.target.textContent);
+});
+</script>
+</body>
+</html>

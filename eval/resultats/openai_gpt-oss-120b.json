@@ -1,0 +1,298 @@
+{
+ "resume": {
+  "modele": "openai/gpt-oss-120b",
+  "date": "2026-12-08 23:04",
+  "reponses": 16,
+  "reussies": 15,
+  "avec_chiffre_invente": 0,
+  "corrections_declenchees": 1,
+  "duree_mediane_s": 1.1,
+  "jetons_par_question": 3189
+ },
+ "detail": [
+  {
+   "numero": 1,
+   "essai": 1,
+   "question": "Combien de validations en moyenne par jour sur le réseau en 2025 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "En 2025, le réseau entier a enregistré en moyenne **5 911 396 validations** par jour, soit environ **5,9 millions** d’entrées quotidiennes (période du 1 janvier 2025 au 31 décembre 2025).",
+   "duree_s": 1.5,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 2892,
+    "sortie": 343
+   },
+   "outils": [
+    "validations"
+   ]
+  },
+  {
+   "numero": 2,
+   "essai": 1,
+   "question": "Quel a été le jour le plus fréquenté de 2025 sur tout le réseau, avec combien de validations ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Le jour le plus fréquenté de l’année 2025 sur l’ensemble du réseau ferré d’Île‑de‑France a été le **jeudi 4 décembre 2025**, avec **8 052 583 validations** (soit environ 8,05 millions). Cette donnée concerne le réseau entier sur la période du 1 janvier 2025 au 31 décembre 2025.",
+   "duree_s": 1.1,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 2908,
+    "sortie": 404
+   },
+   "outils": [
+    "jours_extremes"
+   ]
+  },
+  {
+   "numero": 3,
+   "essai": 1,
+   "question": "De combien de % la fréquentation moyenne de Châtelet - Les Halles a-t-elle évolué entre 2024 et 2025 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Entre le 1 janvier 2024 et le 31 décembre 2024, le pôle Châtelet‑Les Halles a enregistré en moyenne 163 581 validations par jour. Entre le 1 janvier 2025 et le 31 décembre 2025, cette moyenne est passée à 192 446 validations par jour. La fréquentation moyenne du pôle a donc augmenté de **17,6 %** d’une année sur l’autre.",
+   "duree_s": 2.1,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 2984,
+    "sortie": 395
+   },
+   "outils": [
+    "comparer_periodes"
+   ]
+  },
+  {
+   "numero": 4,
+   "essai": 1,
+   "question": "Quel pôle a le plus progressé entre 2024 et 2025, et de combien de % ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Entre le 1 janvier 2024 et le 31 décembre 2025, le pôle **Montparnasse** a enregistré la plus forte progression, avec une hausse de **35,6 %** du nombre moyen de validations quotidiennes.",
+   "duree_s": 2.1,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 3245,
+    "sortie": 528
+   },
+   "outils": [
+    "classement_poles"
+   ]
+  },
+  {
+   "numero": 5,
+   "essai": 1,
+   "question": "Quel est le pôle le plus fréquenté au premier semestre 2026, en moyenne par jour ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Au premier semestre 2026 (du 01 janvier au 30 juin 2026), le pôle le plus fréquenté est **Saint‑Lazare**, avec une moyenne de **282 845 validations** par jour. Cette moyenne provient du calcul de la fréquentation quotidienne sur l’ensemble de la période indiquée.",
+   "duree_s": 1.3,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 3011,
+    "sortie": 316
+   },
+   "outils": [
+    "classement_poles"
+   ]
+  },
+  {
+   "numero": 6,
+   "essai": 1,
+   "question": "Combien de validations ont été enregistrées sur le réseau le jour de la Fête de la musique 2025 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Le 21 juin 2025, jour de la Fête de la musique, le réseau entier a enregistré **6 647 646 validations**. Ce chiffre correspond aux seules entrées comptabilisées ce samedi-là.",
+   "duree_s": 0.9,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 2908,
+    "sortie": 260
+   },
+   "outils": [
+    "validations"
+   ]
+  },
+  {
+   "numero": 7,
+   "essai": 1,
+   "question": "Quelle est l'erreur du modèle de prévision sur le réseau entier, comparée à la prévision naïve ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "L’erreur du modèle de prévision (WAPE) sur le **réseau entier** pendant la période de test (du 02/01/2026 au 30/06/2026) est de **3,81 %**, contre **8,19 %** pour la prévision naïve « même jour de la semaine précédente ». Ainsi, le modèle réduit l’erreur de près de la moitié par rapport à la méthode naïve.",
+   "duree_s": 1.0,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 3102,
+    "sortie": 146
+   },
+   "outils": [
+    "performance_modele"
+   ]
+  },
+  {
+   "numero": 8,
+   "essai": 1,
+   "question": "Quelle était la prévision à J+7 pour Gare de Lyon le 10 mars 2026, et la valeur réelle ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Le 10 mars 2026, la prévision à J+7 pour la Gare de Lyon était de **164 295 validations** (fourchette à 80 % : 147 928 – 182 472). La valeur réellement observée ce jour‑là était de **170 617 validations**. La réalisation se situe bien dans la fourchette prévue.",
+   "duree_s": 1.1,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 2904,
+    "sortie": 261
+   },
+   "outils": [
+    "prevision"
+   ]
+  },
+  {
+   "numero": 9,
+   "essai": 1,
+   "question": "En moyenne par jour, le réseau a-t-il dépassé en 2025 son niveau de 2019 ? De combien de % ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Oui. En 2025, le nombre moyen de validations quotidiennes sur le réseau entier était de **5,9 millions** (5 911 396) contre **4,6 millions** (4 645 812) en 2019. Cela représente une hausse d’environ **27 %** de la moyenne journalière entre les deux années. (Périodes comparées : du 01 / 01 / 2019 au 31 / 12 / 2019 et du 01 / 01 / 2025 au 31 / 12 / 2025.)",
+   "duree_s": 1.6,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 2978,
+    "sortie": 446
+   },
+   "outils": [
+    "comparer_periodes"
+   ]
+  },
+  {
+   "numero": 10,
+   "essai": 1,
+   "question": "Combien de validations par jour en moyenne à La Défense pendant les Jeux olympiques de 2024 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Pendant les Jeux olympiques de 2024 (du 26 juillet 2024 au 11 août 2024), le pôle La Défense a enregistré en moyenne **107 002 validations** par jour. Cette moyenne résulte du total de 1 819 034 validations réparti sur les 17 jours de la période.",
+   "duree_s": 1.4,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 3499,
+    "sortie": 384
+   },
+   "outils": [
+    "validations"
+   ]
+  },
+  {
+   "numero": 11,
+   "essai": 1,
+   "question": "Quel mois de 2025 a été le moins fréquenté sur le réseau, en moyenne par jour ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Le mois le moins fréquenté en 2025 sur l’ensemble du réseau était **août 2025**, avec une moyenne de **4 117 865 validations par jour**.",
+   "duree_s": 3.5,
+   "appels_modele": 3,
+   "corrections": 1,
+   "jetons": {
+    "entree": 5476,
+    "sortie": 610
+   },
+   "outils": [
+    "validations"
+   ]
+  },
+  {
+   "numero": 12,
+   "essai": 1,
+   "question": "Quels jours fériés y a-t-il eu en mai 2026 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "En mai 2026, les jours fériés ont été :\n\n- **1 mai 2026 (vendredi)** – Fête du Travail  \n- **8 mai 2026 (vendredi)** – Victoire 1945  \n- **14 mai 2026 (jeudi)** – Ascension  \n- **25 mai 2026 (lundi)** – Lundi de Pentecôte  \n\n(Période : du 01/05/2026 au 31/05/2026).",
+   "duree_s": 0.9,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 2983,
+    "sortie": 256
+   },
+   "outils": [
+    "infos_calendrier"
+   ]
+  },
+  {
+   "numero": 13,
+   "essai": 1,
+   "question": "Gare du Nord a-t-elle vraiment gagné en fréquentation entre le 1er semestre 2025 et le 1er semestre 2026 ?",
+   "reussi": false,
+   "echecs": [
+    "manque l'un de ['redécoup', 'rupture', \"zones d'arrêt\", 'zones voisines']"
+   ],
+   "reponse": "Oui, la moyenne quotidienne des validations à la Gare du Nord passe de **97 381** (premier semestre 2025) à **179 683** (premier semestre 2026), soit une hausse de **+84,5 %**.  \nCependant, un avertissement indique qu’une redéfinition des zones d’arrêt au 1 janvier 2026 a ajouté environ 90 000 validations par jour, ce qui fausse la comparaison et ne reflète pas forcément une vraie progression de la fréquentation.",
+   "duree_s": 0.9,
+   "appels_modele": 2,
+   "corrections": 0,
+   "jetons": {
+    "entree": 3052,
+    "sortie": 280
+   },
+   "outils": [
+    "comparer_periodes"
+   ]
+  },
+  {
+   "numero": 14,
+   "essai": 1,
+   "question": "Combien de validations à la station Nation en 2025 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "La station Nation ne fait pas partie des 10 grands pôles dont les données sont disponibles ; je ne peux donc pas fournir le nombre de validations pour 2025.",
+   "duree_s": 0.8,
+   "appels_modele": 1,
+   "corrections": 0,
+   "jetons": {
+    "entree": 1370,
+    "sortie": 89
+   },
+   "outils": []
+  },
+  {
+   "numero": 15,
+   "essai": 1,
+   "question": "Combien de validations prévois-tu sur le réseau pour le 24 décembre 2026 ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Je ne peux pas fournir de prévision pour le 24 décembre 2026, car les prévisions du modèle ne couvrent que la période du 2 janvier 2026 au 30 juin 2026.",
+   "duree_s": 1.0,
+   "appels_modele": 1,
+   "corrections": 0,
+   "jetons": {
+    "entree": 1377,
+    "sortie": 142
+   },
+   "outils": []
+  },
+  {
+   "numero": 16,
+   "essai": 1,
+   "question": "Quelle est la ligne de métro la plus chargée ?",
+   "reussi": true,
+   "echecs": [],
+   "reponse": "Je ne dispose pas de données par ligne de métro ; les informations disponibles ne concernent que le réseau global et les 10 grands pôles.",
+   "duree_s": 0.5,
+   "appels_modele": 1,
+   "corrections": 0,
+   "jetons": {
+    "entree": 1368,
+    "sortie": 108
+   },
+   "outils": []
+  }
+ ]
+}
