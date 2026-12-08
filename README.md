@@ -97,7 +97,7 @@ python -m app.agent "Quel pôle a le plus progressé entre 2024 et 2025 ?"
 Tests et évaluation :
 
 ```bash
-pytest                                      # 70 tests, sans réseau ni LLM (faux modèle)
+pytest                                      # 73 tests, sans réseau ni LLM (faux modèle)
 python -m eval.evaluer --pause 20           # appelle le vrai modèle configuré
 ```
 

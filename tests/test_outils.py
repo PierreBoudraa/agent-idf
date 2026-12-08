@@ -152,3 +152,12 @@ def test_libelle_des_periodes(debut, fin, attendu):
 def test_lecture_des_comparaisons():
     assert outils.classement_poles("2025", "2025", "2024", "2024")["lecture"].endswith("2025 comparé à 2024")
     assert outils.comparer_periodes("reseau", "2019", "2019", "2025", "2025")["lecture"].endswith("2025 comparé à 2019")
+
+
+@pytest.mark.parametrize("a,b,attendu", [
+    ("2025", "2024", "2025 comparé à 2024"),
+    ("2025", "du 01/01/2015 au 31/12/2024", "2025 comparé à la période du 01/01/2015 au 31/12/2024"),
+    ("le 21/06/2026", "le 21/06/2025", "le 21/06/2026 comparé au 21/06/2025"),
+])
+def test_comparaison_lisible(a, b, attendu):
+    assert outils.comparaison(a, b) == attendu

@@ -195,6 +195,16 @@ def libelle(d, f):
     return f"du {d:%d/%m/%Y} au {f:%d/%m/%Y}"
 
 
+def comparaison(a, b):
+    """« 2025 comparé à 2024 », « 2025 comparé à la période du 01/01/2015 au 31/12/2024 », « ... comparé au 21/06/2025 »."""
+    if b.startswith("le "):
+        b = "au " + b[3:]
+        return f"{a} comparé {b}"
+    if b.startswith(("du ", "de ")):
+        b = "la période " + b
+    return f"{a} comparé à {b}"
+
+
 # ---------------------------------------------------------------- outils
 
 def validations(perimetre=RESEAU, debut=None, fin=None, pas="jour"):
@@ -261,7 +271,7 @@ def comparer_periodes(perimetre=RESEAU, debut_a=None, fin_a=None, debut_b=None, 
                               "moyenne_par_jour": int(round(s.mean()))}
     resultat = {"perimetre": perimetre, "periode_a": resume(a, da, fa), "periode_b": resume(b, db, fb),
                 "evolution_moyenne_par_jour_pct": _pct(b.mean(), a.mean()),
-                "lecture": f"évolution de la moyenne par jour : {libelle(db, fb)} comparé à {libelle(da, fa)}"}
+                "lecture": f"évolution de la moyenne par jour : {comparaison(libelle(db, fb), libelle(da, fa))}"}
     return _avec_avertissements(resultat, [perimetre], [(da, fa), (db, fb)])
 
 
@@ -284,7 +294,7 @@ def classement_poles(debut=None, fin=None, debut_reference=None, fin_reference=N
     if ref:
         resultat["periode_reference"] = _periode(*ref)
         resultat["lecture"] = (f"moyenne_par_jour : {libelle(d, f)} ; moyenne_par_jour_reference : {libelle(*ref)} ; "
-                               f"evolution_pct : {libelle(d, f)} comparé à {libelle(*ref)}")
+                               f"evolution_pct : {comparaison(libelle(d, f), libelle(*ref))}")
     else:
         resultat["lecture"] = f"moyenne par jour, {libelle(d, f)}"
     return _avec_avertissements(resultat, PERIMETRES[1:], [(d, f)] + ([ref] if ref else []))
