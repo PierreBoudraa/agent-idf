@@ -63,7 +63,7 @@ Si un chiffre est introuvable, le modèle reçoit la liste et une seconde chance
 
 FastAPI : une page de chat (`web/index.html`) et `POST /api/question`. La clé du fournisseur reste côté serveur. Pour une démo publique gratuite :
 
-- 15 questions par heure et par visiteur, 300 par jour au total, 3 appels simultanés au modèle ;
+- 15 questions par heure et par visiteur, 300 par jour au total, 3 appels simultanés au modèle (compteurs en mémoire : approximatifs quand l'hébergeur lance plusieurs instances, le quota de Groq restant le plafond réel) ;
 - quand Groq demande d'attendre une ou deux secondes (erreur 429), le client réessaie ; si le quota est vraiment épuisé, la page l'explique au lieu de planter ;
 - l'historique de conversation envoyé par le navigateur est filtré (rôles user/assistant seulement, longueur bornée).
 
@@ -101,6 +101,10 @@ python -m eval.evaluer --pause 20           # appelle le vrai modèle configuré
 
 Les données de `data/` sont produites par `python scripts/export_donnees.py` à partir du projet frequentation-idf.
 
+## Déploiement (Vercel, offre gratuite)
+
+Vercel détecte l'application FastAPI dans `app/main.py` et installe `requirements.txt`. Dans les réglages du projet Vercel, définir les variables d'environnement : `LLM_BASE_URL=https://api.groq.com/openai/v1`, `LLM_API_KEY` (la clé Groq), `LLM_MODEL=openai/gpt-oss-120b`, `LLM_EXTRA={}` et `DERRIERE_PROXY=1` (pour lire l'IP du visiteur derrière le proxy de Vercel). Chaque push sur `main` redéploie.
+
 ## Structure
 
 ```
@@ -112,7 +116,7 @@ web/index.html        la page de chat
 eval/                 le jeu de questions, le correcteur et les résultats par modèle
 tests/                tests des outils, du vérificateur, de la boucle et de l'API
 data/                 validations quotidiennes, calendrier, prévisions et métriques du test
-Dockerfile            image pour Hugging Face Spaces
+vercel.json           déploiement sur Vercel (app/main.py est le point d'entrée)
 ```
 
 ## Données

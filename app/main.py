@@ -6,7 +6,9 @@ la voit jamais.
     uvicorn app.main:app --reload
 
 Garde-fous pour une démo publique gratuite : nombre de questions limité par visiteur et par
-jour, et nombre d'appels simultanés au modèle limité. Si le quota gratuit du fournisseur est
+jour, et nombre d'appels simultanés au modèle limité. Les compteurs sont en mémoire : sur un
+hébergeur qui lance plusieurs instances (Vercel), chaque instance compte de son côté, la limite
+est donc approximative ; le quota du fournisseur reste le plafond réel. Si le quota gratuit du fournisseur est
 épuisé, la page affiche un message au lieu de planter.
 """
 import logging
@@ -29,7 +31,7 @@ RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAR_VISITEUR_PAR_HEURE = int(os.environ.get("LIMITE_PAR_HEURE", "15"))
 PAR_JOUR = int(os.environ.get("LIMITE_PAR_JOUR", "300"))
 SIMULTANES = int(os.environ.get("APPELS_SIMULTANES", "3"))
-# Derrière le proxy d'un hébergeur (Hugging Face Spaces), l'IP du visiteur est dans X-Forwarded-For.
+# Derrière le proxy d'un hébergeur (Vercel), l'IP du visiteur est dans X-Forwarded-For.
 # Ailleurs, cet en-tête est falsifiable : on ne le lit que si on le demande.
 DERRIERE_PROXY = os.environ.get("DERRIERE_PROXY", "0") == "1"
 
