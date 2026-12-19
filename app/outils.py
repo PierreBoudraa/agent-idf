@@ -147,6 +147,9 @@ RUPTURES = [
 COVID = (pd.Timestamp("2020-03-01"), pd.Timestamp("2021-06-30"),
          "La période touche le Covid (mars 2020 - juin 2021 : confinements, couvre-feux, télétravail) : "
          "fréquentation exceptionnellement basse, à ne pas comparer telle quelle à une année normale.")
+TITRES = ("Les validations ne comptent pas les tickets papier (magnétiques), remplacés peu à peu par des cartes : "
+          "une partie de l'évolution d'une année à l'autre vient de ce changement. Ce n'est pas une mesure fiable de "
+          "l'évolution du nombre de voyageurs.")
 
 
 def _avertissements(perimetres, periodes):
@@ -156,11 +159,23 @@ def _avertissements(perimetres, periodes):
              if pole in perimetres and debut < date <= fin]
     if any(d <= COVID[1] and f >= COVID[0] for d, f in periodes):
         notes.append(COVID[2])
+    if debut.year != fin.year and (fin - debut).days > 300:
+        notes.append(TITRES)
     return notes
 
 
-def _avec_avertissements(resultat, perimetres, periodes):
-    notes = _avertissements(perimetres, periodes)
+def _periode_coupee(debut, fin):
+    """Avertit quand la période demandée dépasse les données : « 2026 » ne couvre que le 1er semestre, et le
+    comparer à toute l'année 2025 mélangerait l'évolution et l'effet des saisons."""
+    d, f = date_valide(debut), date_valide(fin if fin not in (None, "") else debut, fin=True)
+    if d >= DEBUT_DONNEES and f <= FIN_DONNEES:
+        return []
+    return [f"Période incomplète : les données vont du {DEBUT_DONNEES:%d/%m/%Y} au {FIN_DONNEES:%d/%m/%Y}. Pour une "
+            "comparaison juste, prendre les mêmes mois des deux années."]
+
+
+def _avec_avertissements(resultat, perimetres, periodes, notes=()):
+    notes = [*dict.fromkeys(notes), *_avertissements(perimetres, periodes)]
     if notes:
         resultat["avertissements"] = notes
     return resultat
@@ -239,7 +254,7 @@ def validations(perimetre=RESEAU, debut=None, fin=None, pas="jour"):
                                    f"rappeler avec pas = {plus_grand} ou une période plus courte.")
     else:
         resultat["detail"] = lignes
-    return _avec_avertissements(resultat, [perimetre], [(d, f)])
+    return _avec_avertissements(resultat, [perimetre], [(d, f)], _periode_coupee(debut, fin))
 
 
 def jours_extremes(perimetre=RESEAU, debut=None, fin=None, sens="max", n=5, jours_ouvres_seulement=False):
@@ -272,7 +287,8 @@ def comparer_periodes(perimetre=RESEAU, debut_a=None, fin_a=None, debut_b=None, 
     resultat = {"perimetre": perimetre, "periode_a": resume(a, da, fa), "periode_b": resume(b, db, fb),
                 "evolution_moyenne_par_jour_pct": _pct(b.mean(), a.mean()),
                 "lecture": f"évolution de la moyenne par jour : {comparaison(libelle(db, fb), libelle(da, fa))}"}
-    return _avec_avertissements(resultat, [perimetre], [(da, fa), (db, fb)])
+    return _avec_avertissements(resultat, [perimetre], [(da, fa), (db, fb)],
+                                _periode_coupee(debut_a, fin_a) + _periode_coupee(debut_b, fin_b))
 
 
 def classement_poles(debut=None, fin=None, debut_reference=None, fin_reference=None):
@@ -297,7 +313,8 @@ def classement_poles(debut=None, fin=None, debut_reference=None, fin_reference=N
                                f"evolution_pct : {comparaison(libelle(d, f), libelle(*ref))}")
     else:
         resultat["lecture"] = f"moyenne par jour, {libelle(d, f)}"
-    return _avec_avertissements(resultat, PERIMETRES[1:], [(d, f)] + ([ref] if ref else []))
+    notes = _periode_coupee(debut, fin) + (_periode_coupee(debut_reference, fin_reference) if ref else [])
+    return _avec_avertissements(resultat, PERIMETRES[1:], [(d, f)] + ([ref] if ref else []), notes)
 
 
 def infos_calendrier(debut=None, fin=None):

@@ -81,7 +81,22 @@ def test_comparer_periodes():
     s = pole("La Défense")
     attendu = round((s.loc["2025"].mean() / s.loc["2019"].mean() - 1) * 100, 1)
     assert r["evolution_moyenne_par_jour_pct"] == attendu
-    assert "avertissements" not in r
+
+
+def test_tickets_papier_signales_entre_deux_annees():
+    signale = lambda r: any("tickets papier" in a for a in r.get("avertissements", []))
+    assert signale(outils.comparer_periodes("reseau", "2019", "2019", "2025", "2025"))
+    assert signale(outils.classement_poles("2025", "2025", "2024", "2024"))
+    assert signale(outils.jours_extremes("reseau"))
+    assert not signale(outils.validations("reseau", "2024", "2024", "mois"))
+    assert not signale(outils.comparer_periodes("reseau", "2025-12-22", "2025-12-28", "2026-01-05", "2026-01-11"))
+
+
+def test_periode_incomplete_signalee():
+    coupee = lambda r: sum("Période incomplète" in a for a in r.get("avertissements", []))
+    assert coupee(outils.comparer_periodes("reseau", "2025", "2025", "2026", "2026")) == 1
+    assert coupee(outils.classement_poles("2026", "2026", "2025", "2025")) == 1
+    assert coupee(outils.comparer_periodes("reseau", "2025-01", "2025-06", "2026-01", "2026-06")) == 0
 
 
 def test_rupture_gare_du_nord_signalee():

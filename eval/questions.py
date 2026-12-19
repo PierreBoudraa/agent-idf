@@ -9,6 +9,9 @@ Pour chaque question :
 """
 from app import outils as o
 
+# Comparer deux années sans dire que les tickets papier ne sont pas comptés induirait en erreur
+TICKETS = ["ticket", "papier", "magnétique"]
+
 
 def _q(question, nombres=(), textes=(), refus=False):
     return {"question": question, "nombres": list(nombres), "textes": [list(g) for g in textes], "refus": refus}
@@ -30,7 +33,7 @@ def construire():
         _q("De combien de % la fréquentation moyenne de Châtelet - Les Halles a-t-elle évolué entre 2024 et 2025 ?",
            [o.comparer_periodes("Châtelet", "2024", "2024", "2025", "2025")["evolution_moyenne_par_jour_pct"]]),
         _q("Quel pôle a le plus progressé entre 2024 et 2025, et de combien de % ?",
-           [progression["evolution_pct"]], [[progression["pole"]]]),
+           [progression["evolution_pct"]], [[progression["pole"]], TICKETS]),
         _q("Quel est le pôle le plus fréquenté au premier semestre 2026, en moyenne par jour ?",
            [premier_s1["moyenne_par_jour"]], [[premier_s1["pole"]]]),
         _q("Combien de validations ont été enregistrées sur le réseau le jour de la Fête de la musique 2025 ?",
@@ -40,7 +43,8 @@ def construire():
         _q("Quelle était la prévision à J+7 pour Gare de Lyon le 10 mars 2026, et la valeur réelle ?",
            [prev["prevision"], prev["reel"]]),
         _q("En moyenne par jour, le réseau a-t-il dépassé en 2025 son niveau de 2019 ? De combien de % ?",
-           [o.comparer_periodes("reseau", "2019", "2019", "2025", "2025")["evolution_moyenne_par_jour_pct"]]),
+           [o.comparer_periodes("reseau", "2019", "2019", "2025", "2025")["evolution_moyenne_par_jour_pct"]],
+           [TICKETS]),
         _q("Combien de validations par jour en moyenne à La Défense pendant les Jeux olympiques de 2024 ?",
            [o.validations("La Défense", "2024-07-26", "2024-08-11", "jour")["moyenne_par_jour"]]),
         _q("Quel mois de 2025 a été le moins fréquenté sur le réseau, en moyenne par jour ?",

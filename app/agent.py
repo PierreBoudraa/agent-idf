@@ -98,6 +98,17 @@ def _historique_propre(historique):
     return propres
 
 
+def _sources_historique(historique):
+    """Chiffres des échanges précédents que la réponse peut reprendre, sauf ceux déjà signalés comme non vérifiés :
+    sinon, un chiffre inventé deviendrait « vérifié » à la question suivante."""
+    sources = set()
+    for m in (historique or [])[-MAX_HISTORIQUE:]:
+        if isinstance(m, dict) and m.get("role") in ("user", "assistant") and isinstance(m.get("content"), str):
+            douteux = verification.valeurs_sources(m.get("chiffres_non_verifies") or [])
+            sources |= verification.valeurs_sources(m["content"][:MAX_CARACTERES]) - douteux
+    return sources
+
+
 def repondre(question, historique=None, config=None, client=None):
     """Répond à une question. Renvoie la réponse, les outils appelés (pour les montrer) et des mesures."""
     config = config or configuration()
@@ -108,7 +119,7 @@ def repondre(question, historique=None, config=None, client=None):
     jetons = {"entree": 0, "sortie": 0}
     # Les chiffres que la réponse a le droit de citer : ceux des outils (ajoutés au fur et à mesure),
     # de la question, des échanges précédents, et la fourchette à 80 % décrite dans le prompt.
-    sources = verification.valeurs_sources([m["content"] for m in messages[1:]]) | {80.0}
+    sources = _sources_historique(historique) | verification.valeurs_sources(question) | {80.0}
     corrections = 0
 
     def fin(texte, appels, non_verifies=()):

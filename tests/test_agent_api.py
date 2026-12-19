@@ -128,3 +128,15 @@ def test_chiffre_invente_signale_si_le_modele_insiste():
     faux = FauxModele([texte("Environ 7 123 456 validations."), texte("Toujours 7 123 456 validations.")])
     r = agent.repondre("Moyenne 2025 ?", config=CONFIG, client=faux)
     assert r["corrections"] == 1 and r["chiffres_non_verifies"] == ["7 123 456"]
+
+
+def test_chiffre_signale_ne_devient_pas_une_source():
+    """Un chiffre inventé, signalé à la question précédente, reste non vérifié s'il est répété."""
+    insiste = lambda: FauxModele([texte("Donc 7 123 456 validations."), texte("Donc 7 123 456 validations.")])
+    historique = [{"role": "user", "content": "Moyenne ?"},
+                  {"role": "assistant", "content": "7 123 456 validations, soit 5 911 396 en 2025.",
+                   "chiffres_non_verifies": ["7 123 456"]}]
+    r = agent.repondre("Et donc ?", historique, config=CONFIG, client=insiste())
+    assert r["chiffres_non_verifies"] == ["7 123 456"]
+    r = agent.repondre("Et donc ?", historique, config=CONFIG, client=FauxModele([texte("Oui, 5 911 396 validations.")]))
+    assert r["chiffres_non_verifies"] == [] and r["corrections"] == 0

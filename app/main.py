@@ -75,6 +75,7 @@ app = FastAPI(title="Agent fréquentation IDF", docs_url=None, redoc_url=None)
 class Message(BaseModel):
     role: str
     content: str
+    chiffres_non_verifies: list[str] = Field(default_factory=list, max_length=50)
 
 
 class Question(BaseModel):

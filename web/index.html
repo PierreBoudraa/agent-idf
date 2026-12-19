@@ -91,6 +91,7 @@
     Un agent IA répond à partir des validations quotidiennes d'Île-de-France Mobilités
     (<span id="periode">2015 – juin 2026</span>), pour le réseau entier et ses 10 plus grands pôles.
     Il ne calcule rien lui-même : chaque chiffre vient d'un outil Python, que vous pouvez inspecter sous la réponse.
+    Les tickets papier ne sont pas comptés dans ces données : une hausse des validations n'est pas toujours une hausse du nombre de voyageurs.
   </p>
   <div class="suggestions" id="suggestions">
     <button type="button">Quel pôle a le plus progressé entre 2024 et 2025 ?</button>
@@ -194,7 +195,7 @@ async function poser(question) {
       : "";
     attente.innerHTML = enHtml(donnees.reponse) + alerte + etapesHtml(donnees.etapes) +
       `<div class="mesures">${donnees.duree_s} s · ${donnees.appels_modele} appel(s) au modèle</div>`;
-    historique.push({ role: "user", content: question }, { role: "assistant", content: donnees.reponse });
+    historique.push({ role: "user", content: question }, { role: "assistant", content: donnees.reponse, chiffres_non_verifies: douteux.slice(0, 50) });
     historique.splice(0, Math.max(0, historique.length - 6));
   } catch (e) {
     attente.className = "message agent erreur";
