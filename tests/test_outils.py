@@ -176,3 +176,11 @@ def test_lecture_des_comparaisons():
 ])
 def test_comparaison_lisible(a, b, attendu):
     assert outils.comparaison(a, b) == attendu
+
+
+def test_comparaison_toujours_de_l_ancien_au_recent():
+    """Si le modèle inverse les deux périodes, le signe de l'évolution reste juste."""
+    endroit = outils.comparer_periodes("La Défense", "2019", "2019", "2025", "2025")
+    assert outils.comparer_periodes("La Défense", "2025", "2025", "2019", "2019") == endroit
+    assert endroit["evolution_moyenne_par_jour_pct"] > 0 and endroit["sens"] == "hausse"
+    assert outils.classement_poles("2024", "2024", "2025", "2025") == outils.classement_poles("2025", "2025", "2024", "2024")

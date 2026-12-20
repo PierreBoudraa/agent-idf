@@ -16,15 +16,15 @@ Jeu d'évaluation de 16 questions dont la réponse est calculée à partir des d
 |---|---|---|---|---|
 | qwen3.5:4b | en local (Ollama, GTX 1650) | 14 / 16 | 64 s | 5 450 |
 | qwen3.8-27b | Groq, offre gratuite | 16 / 16 | 17 s | 5 130 |
-| **gpt-oss-120b** | Groq, offre gratuite | **15 / 16** | **0,8 s** | **3 280** |
+| **gpt-oss-120b** | Groq, offre gratuite | **15 / 16** | **0,7 s** | **3 470** |
 
-La démo utilise gpt-oss-120b, réévalué le 19 décembre 2026 après l'ajout de l'avertissement sur les tickets papier, que deux questions exigent maintenant. Les deux autres modèles ont été évalués le 8 décembre, sur la version précédente. L'échec de gpt-oss-120b est une date mal écrite (« 4 décret 2025 » au lieu de « 4 décembre 2025 »), avec le bon nombre de validations.
+La démo utilise gpt-oss-120b, réévalué le 19 décembre 2026 après l'ajout de l'avertissement sur les tickets papier, que deux questions exigent maintenant. Les deux autres modèles ont été évalués le 8 décembre, sur la version précédente. La réponse comptée fausse pour gpt-oss-120b était juste : le vérificateur avait pris la date « 21 06 2025 » pour un nombre inventé. Il est corrigé depuis, mais le score mesuré est gardé.
 
 - **Le petit modèle invente des chiffres.** Sur une question, qwen3.5:4b a produit une liste entière de valeurs par pôle sans avoir appelé l'outil correspondant. C'est ce qui a motivé le vérificateur (ci-dessous) : il a repéré ces chiffres, puis signalé à l'utilisateur ceux que le modèle n'a pas su corriger.
 - **Les grands modèles sont justes sur presque tout le jeu**, y compris les refus (« station Nation », « prévision pour Noël 2026 », « ligne la plus chargée ») et la question piège sur Gare du Nord, dont la hausse de +84 % en 2026 vient d'un redécoupage des zones d'arrêt.
 - **La démo utilise gpt-oss-120b** : presque aussi juste, une vingtaine de fois plus rapide et moins gourmand en jetons, ce qui compte avec un quota gratuit de 8 000 jetons par minute.
 
-Limites : 16 questions, c'est peu, et je les ai écrites moi-même. Les réponses d'un LLM varient d'une exécution à l'autre (l'option `--repetitions` relance chaque question plusieurs fois). Le vérificateur contrôle les chiffres, pas les raisonnements : une phrase interprétative non fondée passe, de même qu'un « hausse » écrit à la place de « baisse », car le signe n'est pas comparé. Le détail des réponses est dans [eval/resultats/](eval/resultats/).
+Limites : 16 questions, c'est peu, et je les ai écrites moi-même. Les réponses d'un LLM varient d'une exécution à l'autre (l'option `--repetitions` relance chaque question plusieurs fois). Le vérificateur contrôle les chiffres, pas les raisonnements : une phrase interprétative non fondée passe, de même qu'un « hausse » écrit à la place de « baisse », car le signe n'est pas comparé. Pour limiter ce risque, les outils comparent toujours de la période la plus ancienne à la plus récente et indiquent « hausse » ou « baisse ». Le détail des réponses est dans [eval/resultats/](eval/resultats/).
 
 ## Fonctionnement
 
@@ -99,7 +99,7 @@ python -m app.agent "Quel pôle a le plus progressé entre 2024 et 2025 ?"
 Tests et évaluation :
 
 ```bash
-pytest                                      # 76 tests, sans réseau ni LLM (faux modèle)
+pytest                                      # 78 tests, sans réseau ni LLM (faux modèle)
 python -m eval.evaluer --pause 20           # appelle le vrai modèle configuré
 ```
 

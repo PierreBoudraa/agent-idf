@@ -148,8 +148,9 @@ COVID = (pd.Timestamp("2020-03-01"), pd.Timestamp("2021-06-30"),
          "La période touche le Covid (mars 2020 - juin 2021 : confinements, couvre-feux, télétravail) : "
          "fréquentation exceptionnellement basse, à ne pas comparer telle quelle à une année normale.")
 TITRES = ("Les validations ne comptent pas les tickets papier (magnétiques), remplacés peu à peu par des cartes : "
-          "une partie de l'évolution d'une année à l'autre vient de ce changement. Ce n'est pas une mesure fiable de "
-          "l'évolution du nombre de voyageurs.")
+          "une partie de l'évolution d'une année à l'autre vient de ce changement. Ces données ne permettent donc pas "
+          "de dire si le nombre de voyageurs ou le trafic a augmenté, ni s'il a retrouvé son niveau d'avant Covid : "
+          "donner l'évolution des validations, et dire clairement qu'on ne peut pas conclure sur la fréquentation.")
 
 
 def _avertissements(perimetres, periodes):
@@ -281,11 +282,14 @@ def comparer_periodes(perimetre=RESEAU, debut_a=None, fin_a=None, debut_b=None, 
         raise ErreurOutil("Indique debut_a et debut_b (et fin_a, fin_b si les périodes durent plus d'un jour).")
     da, fa = periode_valide(debut_a, fin_a)
     db, fb = periode_valide(debut_b, fin_b)
+    if da > db:  # toujours de la plus ancienne à la plus récente : le modèle inverse parfois A et B, donc le signe
+        (da, fa), (db, fb) = (db, fb), (da, fa)
     a, b = _serie(perimetre, da, fa), _serie(perimetre, db, fb)
     resume = lambda s, d, f: {**_periode(d, f), "jours": int(len(s)), "total": int(s.sum()),
                               "moyenne_par_jour": int(round(s.mean()))}
     resultat = {"perimetre": perimetre, "periode_a": resume(a, da, fa), "periode_b": resume(b, db, fb),
                 "evolution_moyenne_par_jour_pct": _pct(b.mean(), a.mean()),
+                "sens": "hausse" if b.mean() > a.mean() else "baisse" if b.mean() < a.mean() else "stable",
                 "lecture": f"évolution de la moyenne par jour : {comparaison(libelle(db, fb), libelle(da, fa))}"}
     return _avec_avertissements(resultat, [perimetre], [(da, fa), (db, fb)],
                                 _periode_coupee(debut_a, fin_a) + _periode_coupee(debut_b, fin_b))
@@ -297,6 +301,8 @@ def classement_poles(debut=None, fin=None, debut_reference=None, fin_reference=N
     d, f = periode_valide(debut, fin)
     lignes = []
     ref = periode_valide(debut_reference, fin_reference) if debut_reference else None
+    if ref and ref[0] > d:  # même raison que dans comparer_periodes
+        (d, f), ref = ref, (d, f)
     for p in PERIMETRES[1:]:
         s = _serie(p, d, f)
         ligne = {"pole": p, "moyenne_par_jour": int(round(s.mean()))}
@@ -416,7 +422,8 @@ SCHEMAS = [
             "jours_ouvres_seulement": {"type": "boolean", "description": "true pour exclure week-ends, fériés et ponts"}},
            ["perimetre", "debut", "fin", "sens"]),
     _outil("comparer_periodes",
-           "Compare la fréquentation moyenne par jour de deux périodes (A puis B) et donne l'évolution en %.",
+           "Compare la fréquentation moyenne par jour de deux périodes et donne l'évolution en %, de la plus "
+           "ancienne (A) à la plus récente (B).",
            {"perimetre": _PERIMETRE, "debut_a": {"type": "string", "description": _DATE},
             "fin_a": {"type": "string", "description": _DATE}, "debut_b": {"type": "string", "description": _DATE},
             "fin_b": {"type": "string", "description": _DATE}},

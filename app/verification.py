@@ -9,7 +9,8 @@ On ignore les années et les petits entiers sans unité (« 3 jours », « J+1 �
 """
 import re
 
-_DATES = re.compile(r"\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}/\d{1,2}/\d{2,4}\b|\bJ\s?\+\s?\d\b")
+_DATES = re.compile(r"\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}\s?/\s?\d{1,2}\s?/\s?\d{2,4}\b|"
+                    r"(?<!\d)(?<!\d\s)(?:0[1-9]|[12]\d|3[01])\s(?:0[1-9]|1[0-2])\s(?:19|20)\d{2}(?!\s?\d)|\bJ\s?\+\s?\d\b")
 _NOMBRE = re.compile(
     r"(?<![\w,.])"
     r"(?P<signe>[-+−])?\s?"

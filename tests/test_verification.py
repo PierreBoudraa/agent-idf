@@ -17,6 +17,11 @@ def test_annees_dates_et_petits_entiers_ignores():
     assert nombres_ecrits("En 2025, le 2026-05-01, le 01/05/2026, à J+7, les 3 jours et 10 pôles") == []
 
 
+def test_dates_avec_espaces_ignorees_mais_pas_les_grands_nombres():
+    assert nombres_ecrits("la journée du 21 06 2025, puis le 01 / 01 / 2019") == []
+    assert [v for _, v, _ in nombres_ecrits("21 062 025 validations, 12 112 025 ensuite")] == [21062025, 12112025]
+
+
 @pytest.mark.parametrize("ecrit", ["2 860 496", "2,86 millions", "2,9 millions", "près de 3 millions", "-19,5 %",
                                    "environ 20 %", "695 000 de moins"])
 def test_arrondis_acceptes(ecrit):

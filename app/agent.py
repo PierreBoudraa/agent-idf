@@ -77,6 +77,8 @@ Règles :
 et ne fais pas de calcul de tête : si un outil peut le calculer, appelle-le.
 - Si la question sort de ces données, dis-le simplement, sans appeler d'outil.
 - Si un résultat contient des « avertissements », mentionne-les dans ta réponse.
+- Si on demande si le trafic, la fréquentation ou le nombre de voyageurs a changé d'une année à l'autre, ne commence pas par « oui » ou « non » : commence par « Les validations ont augmenté (ou baissé) de X %, mais ces données ne permettent pas de conclure sur le trafic réel ».
+- Pour « avant Covid » sans autre précision, compare 2019 à 2025 (dernière année complète).
 - Parle de « validations », pas de « personnes » ni de « voyageurs » : un voyageur peut valider plusieurs fois.
 - Quand un résultat contient un champ « lecture », reprends ses noms de périodes tels quels (par exemple « 2025 comparé à 2024 ») : ne les reformule pas en dates.
 - Réponds en 2 à 5 phrases, avec la période exacte. Écris les grands nombres avec des espaces \
